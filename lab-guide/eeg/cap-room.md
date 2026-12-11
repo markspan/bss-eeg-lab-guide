@@ -1,0 +1,109 @@
+---
+layout: default
+title: Cap room and cap care
+parent: EEG in our labs
+grand_parent: Lab guide
+nav_order: 6
+---
+
+# Cap room (H-171) and cap care
+
+Room **H-171** is where caps are washed, disinfected and dried after a session, and where the supplies for cap preparation are kept.
+
+<div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+  <figure style="margin: 0; text-align: center;">
+    <img src="../../assets/images/lab-guide/cap-room-overview.jpg" alt="The cap room: work tables with supplies, a cap dryer, a cabinet and a bin" width="360">
+    <figcaption><em>H-171: supplies on the left, a cap dryer on the table</em></figcaption>
+  </figure>
+  <figure style="margin: 0; text-align: center;">
+    <img src="../../assets/images/lab-guide/cap-room-sink.jpg" alt="Sink with two basins, dish soap, hand disinfectant and the Gigasept instructions on the wall" width="360">
+    <figcaption><em>The sink, with basins for washing and disinfecting</em></figcaption>
+  </figure>
+</div>
+
+| Facility | Details |
+|---|---|
+| Sink | Hot and cold water, two basins, soap |
+| Disinfectant | Gigasept FF (new), 2% working solution; instructions on the wall above the sink |
+| Cap dryers | Two dryers with a timer, two caps each: four caps can dry at the same time |
+| Supplies | Paper towels, cotton pads, syringes, blunt needles, gloves |
+| Waste | Medical waste box for blunt needles; see Waste, below |
+
+> **TODO:** where are gel, cleansing gel, stickers and tape measures kept, and who restocks them?
+
+---
+
+## Cleaning a cap, step by step
+
+Clean the cap directly after the session. Dried gel is much harder to remove and wears the electrodes.
+
+1. **Disconnect the cap** from the amplifier or head box.
+2. **Remove the stickers** from the loose electrodes (mastoids, EOG).
+3. **Rinse the cap in warm soapy water.** Keep the connector out of the water: it must stay dry.
+4. **Clean every electrode** with a toothbrush, and the electrode openings with a small stick brush. Do not scratch the electrode surface.
+5. **Rinse in clear water.**
+6. **Disinfect: put the cap in the Gigasept solution for 20 minutes, not longer.** Make sure the whole cap and every electrode is wet. Longer soaking does not disinfect better; it wears the cap.
+7. **Rinse in clear water** again, carefully, until no disinfectant is left.
+8. **Dry the cap for one hour** in a cap dryer (see below).
+9. **Take the cap back to your own lab** once it is dry.
+
+## The Gigasept solution
+
+We disinfect with **Gigasept FF (new)**, in a **2% working solution**:
+
+| Volume | Water | Gigasept FF |
+|---|---|---|
+| 1 litre | 980 ml | 20 ml (one cap full) |
+| 2 litres | 1960 ml | 40 ml (two caps full) |
+
+- **The working solution stays effective for 7 days.** Renew it after a week, or earlier when it is visibly dirty.
+- **Optional:** Gigasept FF soap, added to the working solution, improves cleaning.
+- **Wear gloves and eye protection** when you handle the concentrate. It causes serious eye damage and is harmful if inhaled. Keep the room ventilated.
+- **Never use the concentrate undiluted** on a cap.
+
+<figure style="text-align: center;">
+  <img src="../../assets/images/lab-guide/gigasept-instructions.jpg" alt="Gigasept application instructions in English and Dutch" width="360">
+  <figcaption><em>The Gigasept instructions above the sink</em></figcaption>
+</figure>
+
+> **TODO:** is there a log for when the solution was made up (the sheet next to the sink)? Then: "write the date on the log when you make a new solution".
+
+## Drying
+
+There are two cap dryers. Each is a plastic box with a fan, and holds two caps. **The cap goes inside, the connector and cable stay outside the box**, under the lid.
+
+| Dryer | Timer |
+|---|---|
+| Black lid | 1 hour, 2 hours, or continuous |
+| Blue lid | 30 minutes or 1 hour, on, off |
+
+Set the timer to **one hour**. If both dryers are full, TODO.
+
+<div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+  <figure style="margin: 0; text-align: center;">
+    <img src="../../assets/images/lab-guide/cap-dryers.jpg" alt="Two cap dryers, connectors hanging outside the boxes" width="360">
+    <figcaption><em>The two dryers: connectors stay outside</em></figcaption>
+  </figure>
+  <figure style="margin: 0; text-align: center;">
+    <img src="../../assets/images/lab-guide/cap-dryer-with-caps.jpg" alt="Two caps inside an open dryer" width="270">
+    <figcaption><em>Two caps in a dryer</em></figcaption>
+  </figure>
+</div>
+
+## Waste
+
+| Item | Where it goes |
+|---|---|
+| **Blunt needles** | **Only** in the medical waste box (the blue box with the yellow lid) |
+| **Syringes** | The plastic bin in the hall. Not in the medical waste box |
+| Gel left in a syringe | Squeeze it back into the gel container before you throw the syringe away |
+| Paper towels, cotton pads, stickers | The ordinary bin |
+
+If possible, reuse syringes.
+
+<figure style="text-align: center;">
+  <img src="../../assets/images/lab-guide/medical-waste-box.jpg" alt="Medical waste box with a notice: blunt needles only, no syringes" width="270">
+  <figcaption><em>The medical waste box: blunt needles only</em></figcaption>
+</figure>
+
+> **TODO:** is "reuse syringes" (whiteboard in H-171) the official rule? If so: how are they cleaned?

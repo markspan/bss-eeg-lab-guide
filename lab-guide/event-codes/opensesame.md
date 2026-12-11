@@ -1,0 +1,131 @@
+---
+layout: default
+title: OpenSesame
+parent: Sending event codes
+grand_parent: Lab guide
+nav_order: 2
+---
+
+# Event codes from OpenSesame
+
+Run your experiment from a **personal OpenSesame** (see below). Then there are two ways to send codes: the **`evt_trigger` plugin** (no code) or **pyevt in an inline script** (more control). Both use the same EventExchanger.
+
+## A personal OpenSesame per experiment
+
+We advise running every experiment from its **own copy of OpenSesame**, not from a shared installation:
+
+1. **Download** the Windows version of OpenSesame that needs **no installation** (the zip file) from [osdoc.cogsci.nl](https://osdoc.cogsci.nl/), on your own computer.
+2. **Unpack it** into a folder named after your study, for example `wm-study-opensesame`.
+3. **Add the plugins** your experiment needs (see below), and build and test your experiment with this copy.
+4. **Bring the folder to the stimulus PC** over the network (Unishare), together with your experiment, and run it from there.
+5. **Archive the folder with your data** at the end of the study. The experiment can then be rerun exactly as your participants saw it, with the same OpenSesame, the same plugins and the same Python packages.
+
+Never update this copy during data collection: a new version can change timing or behaviour halfway through your study.
+
+## The plugins
+
+The BSS plugin collection ([evtplugins](https://github.com/markspan/evtplugins)) contains:
+
+| Plugin | Purpose |
+|---|---|
+| `evt_trigger` | Send event codes through an EventExchanger |
+| `response_box` | Collect responses from an RSP-12x button box |
+| `rsp_pygame` | Button boxes and joysticks through pygame |
+| `tactile_stimulator` | Electrotactile stimulator (SHK-1B) |
+| `vas_gui` | Visual analogue scale, controlled with the mouse |
+| `rgb_led_control` | Button boxes with RGB-LED buttons |
+
+Install them into your personal OpenSesame from its Python console:
+
+```
+!pip install pyevt evt-plugins
+```
+
+This also installs `hidapi`, which pyevt needs.
+
+**Leave out `--user`.** Without it, pip installs into the OpenSesame folder itself, so the packages travel with your copy to the stimulus PC and are archived with it. With `--user`, they would go into your Windows profile instead.
+
+Without an EventExchanger connected, the plugin runs in **DUMMY** mode: it only writes what it would have sent to the debug window. That lets you build and test the experiment anywhere.
+
+## Method 1: the `evt_trigger` plugin
+
+### Set up the item
+
+| Setting | Value |
+|---|---|
+| Device | The EventExchanger in this lab (the list shows the connected EVT devices) |
+| Output mode | **Pulse output lines** |
+| Value | The code, for example `[target_code]` to take it from the loop table |
+| Duration | **10** ms |
+| Close device | Only in the very last trigger item of the experiment |
+
+### Place it right after the stimulus
+
+Put the trigger item directly **after** the sketchpad that shows the stimulus, and give that sketchpad a **duration of 0**:
+
+```
+trial_sequence
+  fixation      sketchpad  duration 500
+  target        sketchpad  duration 0       <- shows the target
+  trig_target   evt_trigger  value [target_code], pulse 10 ms
+  response      keyboard_response / response_box
+  trig_response evt_trigger  value [response_code], pulse 10 ms
+  logger
+```
+
+A sketchpad with duration 0 returns as soon as the display has been updated, so the code follows the stimulus within about a millisecond. The response item that follows keeps the target on screen and starts timing from the target.
+
+### Make sure the device is really there
+
+If the plugin cannot find the EventExchanger, it falls back to DUMMY mode **without stopping the experiment**: your participant does the whole task, and the recording has no codes. Prevent that with an inline script right after the first trigger item, in its **run** phase:
+
+```python
+# Stop at once if the trigger item fell back to DUMMY mode.
+# The variable is named after the item: connected_device_<item name>.
+if var.connected_device_trig_target == 'DUMMY':
+    raise RuntimeError('No EventExchanger found: check the USB cable, then restart.')
+```
+
+## Method 2: pyevt in an inline script
+
+Gives you full control over the moment of sending: you show the canvas and send the code in the same script.
+
+**At the start of the experiment** (inline script, *prepare* phase):
+
+```python
+from pyevt import EventExchanger
+
+evt = EventExchanger()
+if not evt.attach_name('EventExchanger'):   # part of the product name
+    raise RuntimeError('No EventExchanger found.')
+evt.clear_lines()
+```
+
+**In each trial** (inline script, *run* phase):
+
+```python
+# my_canvas was built in the prepare phase of this script
+t_onset = my_canvas.show()               # returns when the display has updated
+evt.pulse_lines(var.target_code, 10)     # code, duration in ms
+var.t_onset = t_onset                    # log the onset in the behavioural file
+```
+
+**At the end of the experiment** (inline script, *run* phase):
+
+```python
+evt.clear_lines()
+evt.close()
+```
+
+More on pyevt: [Python (pyevt)](python-pyevt.md).
+
+## Eye tracking in the same experiment
+
+In H-184, send each code to the EyeLink as well. See [EEG and EyeLink](eeg-and-eyelink.md).
+
+## Further reading
+
+- [OpenSesame on this wiki](../../tools-and-methods/building-experiments/opensesame.md)
+- [OpenSesame manual: timing](https://osdoc.cogsci.nl/4.1/manual/timing)
+- [OpenSesame manual: Python inline scripts](https://osdoc.cogsci.nl/4.1/manual/python/about)
+- [evtplugins documentation](https://markspan.github.io/evtplugins/)

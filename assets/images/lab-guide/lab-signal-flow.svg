@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">
+  <title>Signal flow in a lab: subject room and researcher room</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5a5a5a"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b31b1b"/></marker>
+    <style>
+      .room{fill:#fcf8f8;stroke:#c9bdbd;stroke-width:1.5}
+      .box{fill:#fff;stroke:#2f2f2f;stroke-width:1.5}
+      .key{fill:#fff;stroke:#b31b1b;stroke-width:2}
+      .t{fill:#2f2f2f}.s{fill:#5a5a5a;font-size:11px}.h{fill:#2f2f2f;font-weight:700;font-size:15px}
+      .w{fill:none;stroke:#5a5a5a;stroke-width:1.6}
+      .ev{fill:none;stroke:#b31b1b;stroke-width:2.4}
+      .dv{fill:none;stroke:#5a5a5a;stroke-width:1.6;stroke-dasharray:6 4}
+    </style>
+  </defs>
+
+  <!-- rooms -->
+  <rect class="room" x="16" y="16" width="388" height="548" rx="10"/>
+  <text class="h" x="32" y="42">Subject room (sound-muffled)</text>
+  <rect class="room" x="450" y="16" width="494" height="548" rx="10"/>
+  <text class="h" x="466" y="42">Researcher room</text>
+
+  <!-- subject room -->
+  <rect class="box" x="50" y="60" width="336" height="60" rx="6"/>
+  <text class="t" x="218" y="84" text-anchor="middle">Subject monitor, 120 Hz, with photodiode</text>
+  <text class="s" x="218" y="103" text-anchor="middle">input selector: stimulus PC or acquisition PC</text>
+
+  <rect class="box" x="50" y="190" width="336" height="50" rx="6"/>
+  <text class="t" x="218" y="212" text-anchor="middle">Keyboard, mouse, RSP button box</text>
+  <text class="s" x="218" y="229" text-anchor="middle">participant responses</text>
+
+  <rect class="key" x="50" y="300" width="160" height="60" rx="6"/>
+  <text class="t" x="130" y="326" text-anchor="middle">EEG amplifier</text>
+  <text class="s" x="130" y="344" text-anchor="middle">TMSi Refa or ANT eego</text>
+
+  <!-- participant with cap -->
+  <g transform="translate(10,64)">
+  <path d="M262,420 q48,-40 96,0" fill="#efe6e6" stroke="#2f2f2f" stroke-width="1.5"/>
+  <circle cx="310" cy="350" r="40" fill="#fff" stroke="#2f2f2f" stroke-width="1.5"/>
+  <path d="M272,340 a38,38 0 0 1 76,0" fill="none" stroke="#b31b1b" stroke-width="3"/>
+  <g fill="#b31b1b"><circle cx="280" cy="330" r="3"/><circle cx="296" cy="318" r="3"/><circle cx="310" cy="314" r="3"/><circle cx="324" cy="318" r="3"/><circle cx="340" cy="330" r="3"/><circle cx="303" cy="330" r="3"/><circle cx="317" cy="330" r="3"/></g>
+  <text class="s" x="310" y="438" text-anchor="middle">participant with cap</text>
+  </g>
+  <path class="w" d="M282,408 C250,408 240,348 210,348"/>
+
+  <!-- researcher room -->
+  <rect class="box" x="480" y="60" width="160" height="60" rx="6"/>
+  <text class="t" x="560" y="86" text-anchor="middle">Stimulus monitor</text>
+  <text class="s" x="560" y="104" text-anchor="middle">what the participant sees</text>
+  <rect class="box" x="760" y="60" width="160" height="60" rx="6"/>
+  <text class="t" x="840" y="86" text-anchor="middle">Acquisition monitor</text>
+  <text class="s" x="840" y="104" text-anchor="middle">OpenViBE, Charmeleon</text>
+
+  <rect class="box" x="480" y="200" width="160" height="50" rx="6"/>
+  <text class="t" x="560" y="222" text-anchor="middle">DVI splitter</text>
+  <text class="s" x="560" y="239" text-anchor="middle">dual-link</text>
+
+  <rect class="box" x="480" y="320" width="160" height="70" rx="6"/>
+  <text class="t" x="560" y="349" text-anchor="middle">Stimulus PC</text>
+  <text class="s" x="560" y="367" text-anchor="middle">OpenSesame, MATLAB, Python</text>
+
+  <rect class="key" x="480" y="450" width="160" height="50" rx="6"/>
+  <text class="t" x="560" y="472" text-anchor="middle">EventExchanger</text>
+  <text class="s" x="560" y="489" text-anchor="middle">EVT-2</text>
+
+  <rect class="box" x="760" y="320" width="160" height="70" rx="6"/>
+  <text class="t" x="840" y="349" text-anchor="middle">Acquisition PC</text>
+  <text class="s" x="840" y="367" text-anchor="middle">OpenViBE UG recording</text>
+
+  <rect class="box" x="760" y="450" width="160" height="50" rx="6" stroke-dasharray="4 3"/>
+  <text class="t" x="840" y="472" text-anchor="middle">Lab network</text>
+  <text class="s" x="840" y="489" text-anchor="middle">and internet</text>
+
+  <!-- video -->
+  <path class="dv" d="M560,320 V254" marker-end="url(#a)"/>
+  <text class="s" x="566" y="292">DVI</text>
+  <path class="dv" d="M560,200 V124" marker-end="url(#a)"/>
+  <path class="dv" d="M480,225 H462 V150 H130 V124" marker-end="url(#a)"/>
+  <path class="dv" d="M840,320 V124" marker-end="url(#a)"/>
+  <path class="dv" d="M790,320 V136 H306 V124" marker-end="url(#a)"/>
+
+  <!-- responses -->
+  <path class="w" d="M386,215 H436 V355 H476" marker-end="url(#a)"/>
+  <text class="s" x="442" y="290" transform="rotate(90 442 290)">USB</text>
+
+  <!-- event path -->
+  <path class="ev" d="M560,390 V446" marker-end="url(#r)"/>
+  <text class="s" x="566" y="424" fill="#b31b1b">USB</text>
+  <path class="ev" d="M480,475 H418 V330 H214" marker-end="url(#r)"/>
+  <text x="226" y="290" fill="#b31b1b" font-size="12" font-weight="600">event codes 1-255</text>
+  <text class="s" x="226" y="306" fill="#b31b1b">8 trigger lines</text>
+
+  <!-- data path -->
+  <path class="w" d="M130,360 V518 H700 V365 H756" marker-end="url(#a)"/>
+  <text class="s" x="140" y="536">EEG and trigger channel, sample by sample</text>
+  <path class="w" d="M840,390 V446" marker-end="url(#a)"/>
+
+  <!-- legend -->
+  <g transform="translate(466,552)">
+    <line x1="0" y1="0" x2="26" y2="0" class="ev"/><text class="s" x="32" y="4">event codes</text>
+    <line x1="112" y1="0" x2="138" y2="0" class="dv"/><text class="s" x="144" y="4">video</text>
+    <line x1="196" y1="0" x2="222" y2="0" class="w"/><text class="s" x="228" y="4">data, responses</text>
+  </g>
+</svg>

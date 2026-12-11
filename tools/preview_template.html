@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab guide (E-Wiki draft)</title>
+<meta name="claude:search" content="A draft section for a university department's research wiki: a guide to its EEG and eye-tracking labs, with pages on lab layout, caps, montages, impedance, recording software and sending event codes from OpenSesame, MATLAB and Python. It looks like a documentation site with a sidebar, search and red links on a warm off-white page. Also known as a lab manual or lab handbook.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" media="(prefers-color-scheme: dark)">
+<style>
+/* VOICE: calm reference manual, the department wiki's own voice.
+   IDEA: the E-Wiki itself (Just the Docs, Groningen scheme), so the draft reads as it will live.
+   PICTURE: the lab wiring diagram on the home page carries the whole system.
+   COLOUR and TYPE: Groningen red #b31b1b on warm off-white, sidebar #f3f0f0; system sans as Just the Docs.
+   LAYOUT: fixed sidebar with nav and search, one reading column; stacks below 800px. */
+:root{color-scheme:light dark;--bg:light-dark(#fcf8f8,#17191c);--side:light-dark(#f3f0f0,#1f2226);--ink:light-dark(#2f2f2f,#e6e2e2);--mute:light-dark(#5a5a5a,#a9a3a3);--line:light-dark(#e3dada,#33373c);--red:light-dark(#b31b1b,#ff7a72);--code:light-dark(#f5f0f0,#22262b);--todo:light-dark(#fff4d6,#3a3120);--todoline:light-dark(#d9a400,#c99a1e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:var(--red)}a:hover{color:light-dark(#8f1515,#ffa39d)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.side{position:fixed;inset:0 auto 0 0;width:260px;background:var(--side);border-right:1px solid var(--line);overflow-y:auto;padding:18px 14px 40px}
+.brand{font-weight:700;font-size:18px;line-height:1.15;color:var(--ink);text-decoration:none;display:block;padding:4px 8px 12px}
+.brand small{display:block;font-weight:400;font-size:13px;color:var(--mute);margin-top:4px}
+.search{width:100%;font:16px/1.3 inherit;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:light-dark(#fff,#15171a);color:var(--ink);margin-bottom:12px}
+.search:focus{outline:2px solid var(--red);outline-offset:1px}
+.side ul{list-style:none;margin:0;padding:0}.side ul ul{padding-left:14px;border-left:1px solid var(--line);margin-left:8px}
+.side a{display:block;padding:6px 8px;border-radius:5px;color:var(--mute);text-decoration:none;font-size:14.5px;line-height:1.3}
+.side a:hover{background:light-dark(#ebe4e4,#2a2e33);color:var(--ink)}
+.side a.on{color:var(--red);font-weight:600;background:light-dark(#fff,#262a2f)}
+.side li.miss{display:none}
+.menu{display:none}
+main{margin-left:260px;padding:0 clamp(16px,4vw,56px) 80px;max-width:1100px}
+.draft{font-size:13.5px;color:var(--mute);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:8px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:800px){.side{position:static;width:auto;border-right:0;border-bottom:1px solid var(--line);max-height:none}.side nav{display:none}.side.open nav{display:block}.menu{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;margin-bottom:10px}main{margin-left:0}}
+</style>
+<aside class="side" id="side">
+  <a class="brand" href="#{{HOME}}">E-Wiki<small>Lab guide, draft for review</small></a>
+  <button class="menu" id="menu" aria-expanded="false">Pages</button>
+  <input class="search" id="q" type="search" placeholder="Search the lab guide" aria-label="Search the lab guide">
+  <nav aria-label="Lab guide">{{NAV}}</nav>
+</aside>
+
+<style>
+article h1{font-size:clamp(28px,4vw,38px);line-height:1.1;margin:18px 0 16px;text-wrap:balance}
+article h2{font-size:24px;margin:36px 0 10px;line-height:1.2}article h3{font-size:18px;margin:26px 0 8px}
+article p,article li{max-width:72ch}
+article hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+article img{max-width:100%;height:auto;display:block;margin:18px 0;background:#fff;border-radius:8px}
+.crumbs{font-size:13.5px;color:var(--mute);padding-top:14px}.crumbs a{text-decoration:none}
+.src{font:12.5px ui-monospace,Consolas,monospace;color:var(--mute);margin-top:2px}
+.scroll{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;background:light-dark(#fff,#1d2024)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:light-dark(#f3f0f0,#25292e);font-weight:600}
+code{font:0.9em ui-monospace,Consolas,"Cascadia Mono",monospace;background:var(--code);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+pre{position:relative;background:var(--code);border:1px solid var(--line);border-radius:8px;padding:14px 16px;overflow-x:auto;font-size:14px;line-height:1.5}
+pre code{background:none;padding:0;overflow-wrap:normal}pre code.hljs{background:none;padding:0}
+.copy{position:absolute;top:8px;right:8px;font:13px inherit;min-height:32px;padding:0 10px;border:1px solid var(--line);border-radius:5px;background:var(--bg);color:var(--mute);cursor:pointer}
+.copy:hover{color:var(--ink)}
+blockquote{margin:16px 0;padding:10px 16px;border-left:4px solid var(--line);color:var(--mute)}
+blockquote.todo{background:var(--todo);border-left-color:var(--todoline);color:var(--ink);border-radius:0 6px 6px 0}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:48px;border-top:1px solid var(--line);padding-top:16px;flex-wrap:wrap}
+.pager a{text-decoration:none;font-weight:600}
+</style>
+<main id="main">
+  <div class="draft"><span>Preview of the draft <strong>Lab guide</strong> section for the E-Wiki. {{COUNT}} Markdown pages with Just the Docs front matter.</span><span>Yellow boxes are open questions.</span></div>
+  {{ARTICLES}}
+  <div class="pager" id="pager"></div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/matlab.min.js"></script>
+<script>
+{
+  const arts = [...document.querySelectorAll('article')];
+  const links = [...document.querySelectorAll('.side nav a')];
+  const order = links.map(a => a.dataset.id);
+  const home = '{{HOME}}';
+  const pager = document.getElementById('pager');
+  const title = id => document.getElementById(id)?.dataset.title || '';
+
+  function show() {
+    const id = location.hash.slice(1);
+    const target = document.getElementById(id);
+    const page = target && target.tagName === 'ARTICLE' ? id : home;
+    arts.forEach(a => a.hidden = a.id !== page);
+    links.forEach(a => a.classList.toggle('on', a.dataset.id === page));
+    const i = order.indexOf(page);
+    const prev = order[i - 1], next = order[i + 1];
+    pager.innerHTML = (prev ? `<a href="#${prev}">&larr; ${title(prev)}</a>` : '<span></span>') +
+                      (next ? `<a href="#${next}">${title(next)} &rarr;</a>` : '');
+    document.getElementById('side').classList.remove('open');
+    window.scrollTo(0, 0);
+  }
+  addEventListener('hashchange', show);
+  show();
+
+  // Search: keep nav entries whose title or page text matches, plus their ancestors.
+  const q = document.getElementById('q');
+  q.addEventListener('input', () => {
+    const term = q.value.trim().toLowerCase();
+    document.querySelectorAll('.side nav li').forEach(li => li.classList.remove('miss'));
+    if (!term) return;
+    const hit = new Set(arts.filter(a => a.textContent.toLowerCase().includes(term)).map(a => a.id));
+    document.querySelectorAll('.side nav li').forEach(li => {
+      const ids = [...li.querySelectorAll('a')].map(a => a.dataset.id);
+      if (!ids.some(x => hit.has(x))) li.classList.add('miss');
+    });
+    document.getElementById('side').classList.add('open');
+  });
+
+  const menu = document.getElementById('menu');
+  menu.addEventListener('click', () => {
+    const open = document.getElementById('side').classList.toggle('open');
+    menu.setAttribute('aria-expanded', open);
+  });
+
+  // Code: highlight, and a Copy button on every block.
+  document.querySelectorAll('pre code').forEach(c => {
+    if (window.hljs) { try { hljs.highlightElement(c); } catch (e) {} }
+    const b = document.createElement('button');
+    b.className = 'copy'; b.type = 'button'; b.textContent = 'Copy';
+    b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(c.textContent); b.textContent = 'Copied'; }
+      catch (e) { b.textContent = 'Select and copy'; }
+      setTimeout(() => b.textContent = 'Copy', 1500);
+    });
+    c.parentElement.appendChild(b);
+  });
+}
+</script>
+</body>
+</html>
