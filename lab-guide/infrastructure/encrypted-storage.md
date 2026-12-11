@@ -18,7 +18,7 @@ We use **VeraCrypt**. It is installed on every university workplace PC (UWP), an
 
 ## Where to put the container
 
-**On a network drive (X or Y).** Your container then falls under the university's automatic backups. A container on your laptop's internal disk or on a portable drive works, but has no backup: a failing disk takes your data with it.
+**Where you can find it** The desktop is a suitable place, as is the documents folder of the acquisition pc.
 
 Storing personal data on portable media (external drives, USB sticks) is rarely a good idea. If you must, always encrypt it.
 
