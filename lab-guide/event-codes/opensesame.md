@@ -86,7 +86,7 @@ If the plugin cannot find the EventExchanger, it falls back to DUMMY mode **with
 ```python
 # Stop at once if the trigger item fell back to DUMMY mode.
 # The variable is named after the item: connected_device_<item name>.
-if var.connected_device_trig_target == 'DUMMY':
+if connected_device_trig_target == 'DUMMY':
     raise RuntimeError('No EventExchanger found: check the USB cable, then restart.')
 ```
 
@@ -121,18 +121,17 @@ evt.write_lines(0)       # known state: all lines low
 
 ```python
 my_canvas = Canvas()
-my_canvas.text(str(var.code))      # draw your own stimulus here
+my_canvas.text(str(code))          # draw your own stimulus here
 ```
 
 **Run** tab (shows it, and sends the code straight after the display update):
 
 ```python
-t_onset = my_canvas.show()               # returns when the display has updated
-evt.pulse_lines(var.code, PULSE_MS)
-var.t_onset = t_onset                    # log the onset in the behavioural file
+t_onset = my_canvas.show()     # returns when the display has updated; logged as t_onset
+evt.pulse_lines(code, PULSE_MS)
 ```
 
-`code` is a variable in the **loop** surrounding this trial sequence: a column of the loop table, with the event code (1 to 255) for each trial. In an inline script you read it as `var.code`. Put a `logger` item at the end of the trial sequence, as usual.
+`code` is a variable in the **loop** surrounding this trial sequence: a column of the loop table, with the event code (1 to 255) for each trial. In OpenSesame 4, experimental variables are ordinary Python variables in an inline script: you read it simply as `code`, without the old `var.` prefix. The same goes the other way: `t_onset`, set in the script, is logged by the `logger` like any other variable. Put a `logger` item at the end of the trial sequence, as usual.
 
 ### 3. `evt_end`: at the very end of the experiment
 
