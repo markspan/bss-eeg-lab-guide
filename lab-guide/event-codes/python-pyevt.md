@@ -78,8 +78,10 @@ class Triggers:
 
     Args:
         device_name: Part of the device's product name.
-        pulse_ms: Pulse duration in ms; 10 ms is safe at every sampling rate.
-        gap_ms: Minimum time between the end of one pulse and the next one.
+        pulse_ms: Pulse duration in ms; at least two full samples at the
+            sampling rate (10 ms covers 256 Hz and higher).
+        gap_ms: Minimum time between the end of one pulse and the next one;
+            at least two full samples at the sampling rate.
         dummy: If True, print codes instead of sending them (for testing
             without hardware). Never use dummy mode in the lab.
     """

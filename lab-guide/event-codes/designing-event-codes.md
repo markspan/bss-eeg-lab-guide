@@ -38,15 +38,25 @@ Grouping codes by tens (stimuli 10s, responses 20s) makes the `.vmrk` file reada
 
 ## How long a pulse should be
 
-OpenViBE UG accepts a code once its value has been stable for **two samples**. At 512 Hz a sample lasts 1.95 ms, so a code must last at least 4 ms; at 2048 Hz, at least 1 ms.
+OpenViBE UG accepts a code once its value has been stable for **two samples**. So:
 
-**Use 10 ms.** That is safe at every sampling rate in our labs, and short enough not to get in the way.
+**A pulse must last at least two full samples**: at least 2000 / *sampling rate* ms.
+
+| Sampling rate | One sample | Minimum pulse (two samples) |
+|---|---|---|
+| 256 Hz | 3.9 ms | 7.8 ms |
+| 500 Hz | 2.0 ms | 4.0 ms |
+| 512 Hz | 1.95 ms | 3.9 ms |
+| 1000 Hz | 1.0 ms | 2.0 ms |
+| 2048 Hz | 0.49 ms | 1.0 ms |
+
+The EVT-2 sets pulse durations in whole milliseconds, so round up, and add a margin: the amplifier's sample clock and the EVT-2's millisecond clock are not in step, so a pulse of exactly two samples can be caught on only one. A common choice is **10 ms**, which is more than two samples at every rate in this table.
 
 ## How far apart codes must be
 
 A new code is only seen when the lines change to a new non-zero value. With pulses, the lines return to 0 after each code, so:
 
-- **Leave at least the pulse duration plus two samples between two codes**: with 10 ms pulses at 512 Hz, at least 15 ms between onsets. Give it 20 ms to be safe.
+- **Leave at least two full samples between the end of one pulse and the start of the next**, so the lines are seen at 0 in between. Between two onsets that is the pulse duration plus two samples: with 10 ms pulses at 512 Hz, at least 14 ms. Leave a margin here too.
 - **Never let two codes overlap.** What the EVT-2 does with a second code while the first pulse is still on is **undefined**:
   - **older EVT devices can go into an unknown state, and every code after that is lost**, for the rest of the session;
   - newer EVT devices ignore the second code.

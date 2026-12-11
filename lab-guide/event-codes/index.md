@@ -22,7 +22,7 @@ The code is sampled by the amplifier along with the EEG, so once it reaches the 
 ## Four rules
 
 1. **Send the code right after the display update**, not before it and not at the start of the trial. In OpenSesame: a sketchpad with duration 0, then the trigger item. In Psychtoolbox: right after `Screen('Flip')`.
-2. **Use pulses**, at least 10 ms long, and leave time between two codes. See [Designing event codes](designing-event-codes.md).
+2. **Use pulses** that last at least **two full samples**, and leave at least two full samples between two codes. How long that is depends on your sampling rate. See [Designing event codes](designing-event-codes.md).
 3. **Use codes 1 to 255.** Code 0 means "no event".
 4. **Test it.** Before your first participant, record a full run and count the codes in the file. See [Checking your event codes](verifying.md).
 5. **Use the photodiode** when timing matters. Every subject-room monitor has one, recorded on an AUX channel: it shows when the stimulus really appeared.

@@ -56,7 +56,7 @@ Without an EventExchanger connected, the plugin runs in **DUMMY** mode: it only 
 | Device | The EventExchanger in this lab (the list shows the connected EVT devices) |
 | Output mode | **Pulse output lines** |
 | Value | The code, for example `[target_code]` to take it from the loop table |
-| Duration | **10** ms |
+| Duration | At least two full samples at your sampling rate, for example **10** ms (see [Designing event codes](designing-event-codes.md)) |
 | Close device | Only in the very last trigger item of the experiment |
 
 ### Place it right after the stimulus

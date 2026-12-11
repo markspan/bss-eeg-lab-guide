@@ -45,7 +45,7 @@ end
 ```matlab
 % --- setup ---------------------------------------------------------------
 EE  = openEventExchanger();
-PULSE_MS = 10;                                   % see 'Designing event codes'
+PULSE_MS = 10;              % >= two full samples at your sampling rate; see 'Designing event codes'
 
 [win, rect] = PsychImaging('OpenWindow', max(Screen('Screens')), 0);
 ifi = Screen('GetFlipInterval', win);            % ~0.00833 s at 120 Hz

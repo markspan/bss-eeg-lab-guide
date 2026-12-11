@@ -14,7 +14,7 @@ Start at the symptom. If the fix is not here, or the problem is in the hardware,
 | Symptom | Check |
 |---|---|
 | No codes in the signal display | Look at the EVT-2's output LEDs: do they flash when a code is sent? If yes, check the cable to the amplifier and the trigger channel. If no: is the EventExchanger connected and found (OpenSesame plugin not in DUMMY mode)? Is the trigger channel in the acquisition server empty (automatic)? Is the scenario playing? |
-| Some codes missing | Are codes sent too close together, or overlapping (a response during a stimulus pulse)? Newer EVT devices drop the second code. Are pulses at least 10 ms? See [Designing event codes](event-codes/designing-event-codes.md) |
+| Some codes missing | Are codes sent too close together, or overlapping (a response during a stimulus pulse)? Newer EVT devices drop the second code. Do pulses last at least two full samples at your sampling rate? See [Designing event codes](event-codes/designing-event-codes.md) |
 | All codes missing from some moment on | Overlapping pulses can put an older EVT device in an unknown state. Reset the EVT-2 (unplug and replug it, then restart the experiment), and fix the overlap in your code |
 | Codes have the wrong value | Were Write and Pulse modes mixed? Are the lines cleared at the start? |
 | Codes in the display, not in the file | Only codes 1 to 255 from the hardware are written by the BrainVision writer (UG). Was the writer recording (red REC)? |
