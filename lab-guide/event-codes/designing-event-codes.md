@@ -70,6 +70,16 @@ Use **Pulse**. If you use **Write**, the code stays on the lines until you chang
 
 Do not mix the two. The OpenSesame `evt_trigger` plugin pulses relative to the last written value (it combines them bit by bit), so a code that was written and never cleared changes every later pulse.
 
+**Always write 0 at the start of the experiment.** You cannot know in what state the previous user, or a crashed run, left the EventExchanger. Writing 0 before the first code puts every line low, so your first pulse starts from a known state:
+
+| Software | Write 0 at the start |
+|---|---|
+| OpenSesame plugin | An `evt_trigger` item at the very start of the experiment, output mode **Write output lines**, value **0** |
+| OpenSesame inline / Python | `evt.write_lines(0)` (or `evt.clear_lines()`) right after opening the device |
+| MATLAB | `EE.SetLines(uint8(0));` right after `EE.Start()` |
+
+Do the same at the end of the experiment, so the next user starts clean too.
+
 ## Check the codes against the log
 
 At the end of a session, the number of codes in the `.vmrk` file should equal the number of events in your behavioural log. Script that check, and run it after every session. See [Checking your event codes](verifying.md).

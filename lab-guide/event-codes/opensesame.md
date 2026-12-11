@@ -59,6 +59,10 @@ Without an EventExchanger connected, the plugin runs in **DUMMY** mode: it only 
 | Duration | At least two full samples at your sampling rate, for example **10** ms (see [Designing event codes](designing-event-codes.md)) |
 | Close device | Only in the very last trigger item of the experiment |
 
+### Start with all lines at 0
+
+Put one `evt_trigger` item at the **very start** of your experiment, with output mode **Write output lines** and value **0**. That puts the EventExchanger in a known state, whatever the previous run left behind (see [Designing event codes](designing-event-codes.md)).
+
 ### Place it right after the stimulus
 
 Put the trigger item directly **after** the sketchpad that shows the stimulus, and give that sketchpad a **duration of 0**:
