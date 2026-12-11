@@ -31,6 +31,11 @@ So the rule of thumb is: **balance matters more than the lowest number.** A cap 
 
 We measure impedance with **Charmeleon**, which shows every electrode's value live on a head map, coloured from green (good) to red (poor). `Inf` means the channel is open: no contact at all.
 
+<figure style="text-align: center;">
+  <img src="../../assets/images/lab-guide/charmeleon-impedances.png" alt="Charmeleon head map: each electrode a circle with its impedance in kΩ, coloured on a scale from green to dark red; inactive electrodes grey" width="560">
+  <figcaption><em>Charmeleon's head map: each circle shows an electrode's impedance in kΩ, coloured on the scale at the right. Grey electrodes are switched off.</em></figcaption>
+</figure>
+
 1. In the OpenViBE acquisition server, choose the driver and the montage.
 2. Press the **impedance button**. Charmeleon opens with your montage, on this lab's amplifier.
 3. Prepare the electrodes while you watch the head map.
