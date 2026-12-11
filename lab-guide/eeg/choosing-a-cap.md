@@ -56,7 +56,7 @@ The full procedure is on [Preparing the participant](preparing-the-participant.m
 
 ## 5. Extra channels: EOG, ECG and others
 
-Most EEG studies record eye movements (EOG): above and below one eye (vertical), and at the outer corners of both eyes (horizontal). These go on the amplifier's **bipolar (BIP)** inputs, or on EEG inputs of a Refa. Name them in the montage, so they arrive in your file as `VEOG` and `HEOG`. See [Montages](montages.md).
+Most EEG studies record eye movements (EOG): above and below one eye (vertical), and at the outer corners of both eyes (horizontal). These can go on the amplifier's **bipolar (BIP)** inputs, or on EEG inputs of a Refa. Name them in the montage, so they arrive in your file as `VEOG` and `HEOG`. See [Montages](montages.md).
 
 ## Electrode positions for analysis
 
