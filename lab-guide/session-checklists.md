@@ -63,6 +63,7 @@ Print this page, or keep it open on your phone. Tick every item, every session.
 - ☐ Dry cap taken back to your own lab
 - ☐ Lab tidy, waste in the bin, PCs as you found them
 - ☐ Problems reported to lab support
+- ☐ Supplies running low (gel, stickers, syringes, ...) reported to Research Support, **before** they run out
 
 ## At the end of the study
 

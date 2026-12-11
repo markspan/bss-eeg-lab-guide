@@ -29,7 +29,9 @@ Room **H-171** is where caps are washed, disinfected and dried after a session, 
 | Supplies | Paper towels, cotton pads, syringes, blunt needles, gloves |
 | Waste | Medical waste box for blunt needles; see Waste, below |
 
-> **TODO:** where are gel, cleansing gel, stickers and tape measures kept, and who restocks them?
+**Where supplies are kept** (gel, cleansing gel, stickers, tape measures and more) is posted in H-171, and kept up to date there.
+
+**Running low? Ask for restocking before it runs out.** Tell Research Support as soon as you see a supply getting low, not when the last tube is empty: they need time to order and restock. A session cancelled because there is no gel left costs you and the next user far more than an early e-mail.
 
 ---
 
