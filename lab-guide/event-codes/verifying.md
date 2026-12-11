@@ -62,9 +62,9 @@ The time between codes in the recording should match what your experiment intend
 
 Software can only send the code after it asked for the display update. The **photodiode** tells you when the image really appeared.
 
-**Every subject-room monitor has a photodiode attached**, and its signal is recorded on one of the amplifier's **auxiliary (AUX) channels**. It sits on a fixed spot of the screen and reacts to the brightness of that spot. To use it:
+**Every subject-room monitor has a photodiode attached**, and its signal is recorded on one of the amplifier's **auxiliary (AUX) channels**. It sits in the **top-left corner** of the screen and reacts to the brightness of that spot. To use it:
 
-1. **Draw a white patch under the photodiode** together with every stimulus whose timing matters, and a black patch otherwise. The patch must be under the diode, and big enough to cover it.
+1. **Draw a white patch in the top-left corner, under the photodiode**, together with every stimulus whose timing matters, and a black patch otherwise. The patch must be under the diode, and big enough to cover it.
 2. **Make sure the AUX channel is recorded.** OpenViBE UG only records channels that have a name: the photodiode's AUX channel must be named in your [montage](../eeg/montages.md) (for example `Photo`).
 3. **Compare the photodiode's onset with the event code**, over many trials. The mean difference is your delay; its spread is your jitter.
 4. **Or epoch on the photodiode itself.** Detect the onsets in the AUX channel (a threshold crossing) and use those as your event times, with the event code telling you *which* event it was. This removes the display delay from your data altogether.

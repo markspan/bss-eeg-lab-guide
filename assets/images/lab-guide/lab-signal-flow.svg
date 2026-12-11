@@ -27,9 +27,9 @@
   <text class="s" x="218" y="103" text-anchor="middle">input selector: stimulus PC or acquisition PC</text>
 
   <!-- photodiode on the subject monitor, recorded on an AUX channel of the amplifier -->
-  <rect x="54" y="98" width="16" height="16" rx="2" fill="#2f2f2f"/>
-  <circle cx="62" cy="106" r="4.5" fill="#f2c200"/>
-  <path d="M54,106 H34 V320 H46" fill="none" stroke="#c98a00" stroke-width="2" marker-end="url(#p)"/>
+  <rect x="54" y="64" width="16" height="16" rx="2" fill="#2f2f2f"/>
+  <circle cx="62" cy="72" r="4.5" fill="#f2c200"/>
+  <path d="M54,72 H34 V320 H46" fill="none" stroke="#c98a00" stroke-width="2" marker-end="url(#p)"/>
   <text x="29" y="214" fill="#c98a00" font-size="11" font-weight="600" text-anchor="middle" transform="rotate(-90 29 214)">photodiode to AUX</text>
 
   <rect class="box" x="50" y="190" width="336" height="50" rx="6"/>
