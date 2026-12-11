@@ -45,9 +45,11 @@ The impedances are also measured automatically when a recording with the BrainVi
 
 ### Watching impedances in the subject room
 
-You prepare the cap in the subject room, but Charmeleon runs on the acquisition PC in the researcher room. Charmeleon has a **web view**: in Charmeleon, choose *Web > Web View...*, and open the address it shows (or scan the QR code) in a browser on any device on the same network. The head map updates every second.
+You prepare the cap in the subject room, but Charmeleon runs on the acquisition PC in the researcher room. The usual way to see it while you work: **switch the input of the subject-room monitor to the acquisition PC.** The monitor in the subject room is connected to both PCs, and its input selector chooses which one it shows.
 
-Or simply switch the subject-room monitor's input to the acquisition PC while you prepare the cap, and **switch it back to the stimulus PC before the experiment starts**. See [PCs and displays](../infrastructure/pcs-and-displays.md).
+**Switch it back to the stimulus PC before the experiment starts**, and check that the participant sees your experiment. See [PCs and displays](../infrastructure/pcs-and-displays.md).
+
+Alternative: Charmeleon's **web view**. In Charmeleon, choose *Web > Web View...*, and open the address it shows (or scan the QR code) in a browser on a phone or tablet on the same network. The head map updates every second.
 
 ## Getting impedances down: what works
 
