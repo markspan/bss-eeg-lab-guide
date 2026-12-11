@@ -119,11 +119,10 @@ Set the timer to **one hour**. If both dryers are full, TODO.
 | Gel left in a syringe | Squeeze it back into the gel container before you throw the syringe away |
 | Paper towels, cotton pads, stickers | The ordinary bin |
 
-If possible, reuse syringes.
+**Reuse syringes, for at most one day.** A syringe only holds gel and never touches the participant (the blunt needle does), so it needs no cleaning: refill it and use it again during the same day. At the end of the day it goes into the plastic bin in the hall. Blunt needles are never reused.
 
 <figure style="text-align: center;">
   <img src="../../assets/images/lab-guide/medical-waste-box.jpg" alt="Medical waste box with a notice: blunt needles only, no syringes" width="270">
   <figcaption><em>The medical waste box: blunt needles only</em></figcaption>
 </figure>
 
-> **TODO:** is "reuse syringes" (whiteboard in H-171) the official rule? If so: how are they cleaned?
