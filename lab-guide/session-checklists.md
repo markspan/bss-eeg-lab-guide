@@ -31,7 +31,7 @@ Print this page, or keep it open on your phone. Tick every item, every session.
 - ☐ Experiment started in test mode: codes appear in the signal display, and the photodiode channel responds to the white patch
 - ☐ EventExchanger found (no DUMMY mode)
 - ☐ Response devices work
-- ☐ H-184: EyeLink on, camera image fine
+- ☐ H-184: EyeLink camera power plugged in (otherwise: "no eyelink camera found"), EyeLink PC on, camera image fine
 - ☐ Informed consent form and participant information ready
 
 ## With the participant
@@ -62,6 +62,7 @@ Print this page, or keep it open on your phone. Tick every item, every session.
 - ☐ Blunt needles in the medical waste box; syringes reused for at most one day, then in the plastic bin in the hall
 - ☐ Dryers full? Waited for room; no cap left lying around in H-171
 - ☐ Dry cap taken back to your own lab
+- ☐ H-184: EyeLink camera power unplugged
 - ☐ Lab tidy, waste in the bin, PCs as you found them
 - ☐ Problems reported to lab support
 - ☐ Supplies running low (gel, stickers, syringes, ...) reported to Research Support, **before** they run out

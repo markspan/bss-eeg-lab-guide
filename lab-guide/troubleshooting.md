@@ -46,6 +46,7 @@ Start at the symptom. If the fix is not here, or the problem is in the hardware,
 | Symptom | Check |
 |---|---|
 | Participant sees OpenViBE or Charmeleon instead of the experiment | The subject-room monitor is on the acquisition PC's input. Switch its input selector back to the stimulus PC (usually the DVI input) |
+| H-184: EyeLink PC says "no eyelink camera found" | The camera's power is not connected. The camera has no switch: plug in its power |
 | Refresh rate reported far from 120 Hz | The display chain changed: splitter, cable, monitor setting. Report it, do not collect data |
 | Photodiode channel missing from the file | It is only recorded when the montage names its AUX channel. See [Montages](eeg/montages.md) |
 | Photodiode channel flat | No white patch drawn under the diode, or the patch is in the wrong place |
