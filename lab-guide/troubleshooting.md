@@ -39,6 +39,7 @@ Start at the symptom. If the fix is not here, or the problem is in the hardware,
 | eego: channel list cannot be read | Charmeleon still holds the amplifier. Close Charmeleon, then open the driver settings again |
 | "Port in use" when starting the acquisition server | Another acquisition server is already running. Close it |
 | Lost samples climb during the recording | The acquisition PC is busy. Close other programs; never copy files during a recording |
+| OpenSesame: `NameError: name '...' is not defined` in an inline script's Run tab | The object is created nowhere before it is used. Build it in the Prepare tab of the same inline_script, or in an earlier item. See [OpenSesame](event-codes/opensesame.md) |
 | Where are the error messages? | `%APPDATA%\OpenVIBE-4.0\log\` on the acquisition PC |
 
 ## Display and timing

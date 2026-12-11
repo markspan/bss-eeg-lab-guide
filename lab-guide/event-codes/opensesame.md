@@ -92,32 +92,54 @@ if var.connected_device_trig_target == 'DUMMY':
 
 ## Method 2: pyevt in an inline script
 
-Gives you full control over the moment of sending: you show the canvas and send the code in the same script.
+Gives you full control over the moment of sending: you show the stimulus and send the code in the same script.
 
-**At the start of the experiment** (inline script, *prepare* phase):
+An `inline_script` item has two tabs, **Prepare** and **Run**. OpenSesame runs every Prepare tab of a sequence first, then every Run tab. Anything the Run tab uses must already exist: build it in the Prepare tab of the **same** item (or in an earlier item). Otherwise the Run tab stops with `NameError: name '...' is not defined`.
+
+You need three inline scripts.
+
+### 1. `evt_start`: at the very start of the experiment
+
+**Prepare** tab:
 
 ```python
 from pyevt import EventExchanger
 
+PULSE_MS = 10            # at least two full samples at your sampling rate
+
 evt = EventExchanger()
 if not evt.attach_name('EventExchanger'):   # part of the product name
-    raise RuntimeError('No EventExchanger found.')
-evt.clear_lines()
+    raise RuntimeError('No EventExchanger found: check the USB cable, then restart.')
+evt.write_lines(0)       # known state: all lines low
 ```
 
-**In each trial** (inline script, *run* phase):
+**Run** tab: empty.
+
+### 2. `show_target`: in the trial sequence, where the target appears
+
+**Prepare** tab (builds the stimulus before the trial starts, so that showing it is fast):
 
 ```python
-# my_canvas was built in the prepare phase of this script
+my_canvas = Canvas()
+my_canvas.text(var.target_text)    # draw your own stimulus here
+```
+
+**Run** tab (shows it, and sends the code straight after the display update):
+
+```python
 t_onset = my_canvas.show()               # returns when the display has updated
-evt.pulse_lines(var.target_code, 10)     # code, duration in ms
+evt.pulse_lines(var.target_code, PULSE_MS)
 var.t_onset = t_onset                    # log the onset in the behavioural file
 ```
 
-**At the end of the experiment** (inline script, *run* phase):
+`var.target_text` and `var.target_code` are columns of your loop table; use your own names. Put a `logger` item at the end of the trial sequence, as usual.
+
+### 3. `evt_end`: at the very end of the experiment
+
+**Run** tab:
 
 ```python
-evt.clear_lines()
+evt.write_lines(0)       # leave the lines low for the next user
 evt.close()
 ```
 
