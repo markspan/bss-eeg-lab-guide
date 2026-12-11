@@ -8,7 +8,7 @@ nav_order: 5
 
 # EEG and EyeLink (H-184)
 
-In H-184 you record two data streams at once: the EEG on the acquisition PC, and the eye data in an **EDF** file on the EyeLink. They have separate clocks. To combine them, every important event must appear in **both** files, so they can be aligned afterwards.
+In H-184 you record two data streams at once: the EEG on the acquisition PC, and the eye data in an **EDF** file on the EyeLink PC (OpenSesame copies the EDF to the stimulus PC at the end of the experiment). They have separate clocks. To combine them, every important event must appear in **both** files, so they can be aligned afterwards.
 
 ## The principle
 
