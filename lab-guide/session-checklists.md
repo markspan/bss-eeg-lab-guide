@@ -42,7 +42,7 @@ Print this page, or keep it open on your phone. Tick every item, every session.
 - ☐ Impedances low and balanced; reference and ground first ([Impedance](eeg/impedance.md))
 - ☐ EOG electrodes placed, if used
 - ☐ Participant instructed: sit still, relax jaw and shoulders, blink in the breaks
-- ☐ Camera image visible in the researcher room
+- ☐ Camera pointed at the participant, image visible in the researcher room
 - ☐ Recording started in Designer (red REC), file named with the participant code
 - ☐ Signal checked: no flat or noisy channels, blinks visible on frontal and EOG channels
 - ☐ H-184: eye tracker calibrated and validated

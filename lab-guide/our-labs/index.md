@@ -52,7 +52,7 @@ Every lab consists of two rooms:
 | Photodiode | On the subject-room monitor, recorded on an AUX channel of the amplifier |  [PCs and displays](../infrastructure/pcs-and-displays.md) |
 | Response devices | Keyboard, mouse, RSP-12x button boxes on the stimulus PC |
 | Audio | Speakers in the subject room, Behringer UM2 USB audio interface (the stimulus PC's default sound device) |
-| Camera | USB camera in the subject room, pointed at the screen, shown on a researcher-room PC of your choice; no sound |
+| Camera | USB camera in the subject room, shown on a researcher-room PC of your choice; no sound. Point it at the participant to keep an eye on them |
 | Patch panel | Feeds cables (video, USB, network, BNC, power) through the wall between the rooms | [Response devices](../infrastructure/response-devices.md) |
 | Software | OpenViBE UG, Charmeleon, OpenSesame, MATLAB, Psychtoolbox | [How a lab is wired](../infrastructure/index.md) |
 

@@ -83,6 +83,8 @@ There is no intercom, but the participant can be heard in the researcher room, a
 
 Each subject room has a **USB camera**, pointed at the screen, connected to one of the PCs in the researcher room. It has **no sound**. Use it to keep an eye on the participant: are they awake, looking at the screen, moving, taking the cap off?
 
+- **Point it at the participant** when you use it to keep an eye on them. Usually it points at the screen; turn it towards the participant's face and upper body before the session.
+
 - The camera is for watching, not for recording. Recording video of participants is only allowed when your ethics approval and the participant's consent cover it.
 - Which researcher-room PC shows the image, and in which camera program, is up to you.
 
