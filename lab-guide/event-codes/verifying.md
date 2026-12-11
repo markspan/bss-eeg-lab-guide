@@ -49,7 +49,7 @@ def main(vhdr_path: str, log_path: str, code_column: str) -> None:
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:4])   # check_codes.py rec.vhdr log.csv target_code
+    main(*sys.argv[1:4])   # check_codes.py rec.vhdr log.csv code
 ```
 
 If your log has several code columns (stimulus and response), combine them in order of time before comparing.

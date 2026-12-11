@@ -27,7 +27,7 @@ For the events, use one inline script that sends both:
 
 ```python
 # run phase, right after the stimulus is shown
-code = var.target_code
+code = var.code                        # `code`: variable in the surrounding loop
 evt.pulse_lines(code, 10)              # to the EEG (see the OpenSesame page)
 eyetracker.log(f'TRIGGER {code}')      # to the EDF, as a message
 ```

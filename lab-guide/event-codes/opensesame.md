@@ -55,7 +55,7 @@ Without an EventExchanger connected, the plugin runs in **DUMMY** mode: it only 
 |---|---|
 | Device | The EventExchanger in this lab (the list shows the connected EVT devices) |
 | Output mode | **Pulse output lines** |
-| Value | The code, for example `[target_code]` to take it from the loop table |
+| Value | The code, for example `[code]` to take it from the variable `code` in the loop table |
 | Duration | At least two full samples at your sampling rate, for example **10** ms (see [Designing event codes](designing-event-codes.md)) |
 | Close device | Only in the very last trigger item of the experiment |
 
@@ -71,7 +71,7 @@ Put the trigger item directly **after** the sketchpad that shows the stimulus, a
 trial_sequence
   fixation      sketchpad  duration 500
   target        sketchpad  duration 0       <- shows the target
-  trig_target   evt_trigger  value [target_code], pulse 10 ms
+  trig_target   evt_trigger  value [code], pulse 10 ms
   response      keyboard_response / response_box
   trig_response evt_trigger  value [response_code], pulse 10 ms
   logger
@@ -121,18 +121,18 @@ evt.write_lines(0)       # known state: all lines low
 
 ```python
 my_canvas = Canvas()
-my_canvas.text(var.target_text)    # draw your own stimulus here
+my_canvas.text(str(var.code))      # draw your own stimulus here
 ```
 
 **Run** tab (shows it, and sends the code straight after the display update):
 
 ```python
 t_onset = my_canvas.show()               # returns when the display has updated
-evt.pulse_lines(var.target_code, PULSE_MS)
+evt.pulse_lines(var.code, PULSE_MS)
 var.t_onset = t_onset                    # log the onset in the behavioural file
 ```
 
-`var.target_text` and `var.target_code` are columns of your loop table; use your own names. Put a `logger` item at the end of the trial sequence, as usual.
+`code` is a variable in the **loop** surrounding this trial sequence: a column of the loop table, with the event code (1 to 255) for each trial. In an inline script you read it as `var.code`. Put a `logger` item at the end of the trial sequence, as usual.
 
 ### 3. `evt_end`: at the very end of the experiment
 
