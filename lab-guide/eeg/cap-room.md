@@ -24,7 +24,7 @@ Room **H-171** is where caps are washed, disinfected and dried after a session, 
 | Facility | Details |
 |---|---|
 | Sink | Hot and cold water, two basins, soap |
-| Disinfectant | Gigasept FF (new), 2% working solution; instructions on the wall above the sink |
+| Disinfectant | Gigasept FF (new), 2% working solution; manufacturer's instructions on the wall above the sink |
 | Cap dryers | Two dryers with a timer, two caps each: four caps can dry at the same time |
 | Supplies | Paper towels, cotton pads, syringes, blunt needles, gloves |
 | Waste | Medical waste box for blunt needles; see Waste, below |
@@ -49,23 +49,42 @@ Clean the cap directly after the session. Dried gel is much harder to remove and
 
 ## The Gigasept solution
 
-We disinfect with **Gigasept FF (new)**, in a **2% working solution**:
+We disinfect with **Gigasept FF (new)**, in a **2% working solution**. The manufacturer's instructions hang above the sink, in English and Dutch; this is a summary.
+
+### Making the solution
 
 | Volume | Water | Gigasept FF |
 |---|---|---|
 | 1 litre | 980 ml | 20 ml (one cap full) |
 | 2 litres | 1960 ml | 40 ml (two caps full) |
 
-- **The working solution stays effective for 7 days.** Renew it after a week, or earlier when it is visibly dirty.
-- **Check the log next to the sink** before you use the solution: it shows when it was made. **When you make a new solution, write the date on the log.**
-- **Optional:** Gigasept FF soap, added to the working solution, improves cleaning.
-- **Wear gloves and eye protection** when you handle the concentrate. It causes serious eye damage and is harmful if inhaled. Keep the room ventilated.
-- **Never use the concentrate undiluted** on a cap.
+- Mix the concentrate with water. Dose it exactly: the cap of the bottle holds 20 ml.
+- **Optional:** add Gigasept FF soap to the working solution. It improves the cleaning.
+- Close the bottle fully after use.
 
-<figure style="text-align: center;">
-  <img src="../../assets/images/lab-guide/gigasept-instructions.jpg" alt="Gigasept application instructions in English and Dutch" width="360">
-  <figcaption><em>The Gigasept instructions above the sink</em></figcaption>
-</figure>
+### Using it
+
+- **Make sure every surface gets wet.** Put the cap in so that all electrodes are fully under the solution.
+- **Rinse the cap carefully** with clean water after you take it out of the bath.
+
+### How long it lasts
+
+- **The working solution stays effective for 7 days.** Renew it after a week, and earlier when it is heavily contaminated.
+- **Check the log next to the sink** before you use the solution: it shows when it was made. **When you make a new solution, write the date on the log.**
+
+### Safety
+
+The concentrate is hazardous:
+
+| | |
+|---|---|
+| **Danger** | Causes serious eye damage (H318) |
+| | Harmful if inhaled (H332) |
+| **Do** | Wear protective gloves and eye protection (P280) |
+| | Use only in a well-ventilated room (P271) |
+| | Do not breathe in vapour or spray (P261) |
+
+Avoid all contact with the concentrate, and never use it undiluted on a cap.
 
 ## Drying
 
