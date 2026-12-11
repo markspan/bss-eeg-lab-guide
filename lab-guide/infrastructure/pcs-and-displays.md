@@ -75,7 +75,7 @@ The subject room has speakers. Sound comes from the stimulus PC through a **Behr
 
 - **Audio timing is less predictable than video timing.** Every sound card and driver adds its own delay. If the onset of a sound matters for your ERPs, measure it: record the audio output on an auxiliary channel and compare its onset with your event code.
 - **Set the volume before the participant arrives**, and keep it the same for every participant.
-- **ASIO needs ASIO drivers.** If you want to use the UM2 in **ASIO mode** (for low and stable audio latency, for example with PsychoPy or Psychtoolbox), the PC needs an ASIO driver for it. For the UM2 that will most likely be **[ASIO4ALL](https://asio4all.org/)**, a free, generic ASIO driver. Check whether it is installed on the stimulus PC, install it if not, and select the UM2 in it. Without ASIO, sound goes through the normal Windows audio path, with more and more variable delay.
+- **ASIO needs ASIO drivers.** If you want to use the UM2 in **ASIO mode** (for low and stable audio latency, for example with PsychoPy or Psychtoolbox), the PC needs an ASIO driver for it. For the UM2 that will most likely be **ASIO4ALL**, a free, generic ASIO driver. Download it here: **[ASIO4ALL 2.22 installer](../../assets/ASIO4ALL_2_22.exe)** (virus-checked copy; use this one, not a download from elsewhere). Check whether it is installed on the stimulus PC, install it if not, and select the UM2 in it. Without ASIO, sound goes through the normal Windows audio path, with more and more variable delay.
 
 There is no intercom, but the participant can be heard in the researcher room, and the cabin door can always be opened from the inside.
 

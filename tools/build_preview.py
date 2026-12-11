@@ -30,6 +30,7 @@ import yaml
 
 LIVE_WIKI = "https://rug-gmw.github.io/E-department-research-wiki/"
 SECTION = "lab-guide"
+REPO_RAW = "https://github.com/markspan/bss-eeg-lab-guide/raw/main/"
 
 
 @dataclass
@@ -91,6 +92,9 @@ def resolve_link(page: Page, href: str, ids: dict[str, str], root: Path) -> str:
     joined = posixpath.normpath(posixpath.join(posixpath.dirname(page.rel), target))
     if joined in ids:
         return f"#{ids[joined]}"
+    if joined.startswith("assets/") and not joined.endswith(".md"):
+        # Downloads (installers and the like) are served from the repository.
+        return REPO_RAW + joined
     if joined.endswith(".md"):
         live = joined[:-3]
         live = live[: -len("index")] if live.endswith("index") else live + ".html"

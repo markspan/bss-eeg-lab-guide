@@ -22,7 +22,7 @@ The pages are written for the
 
 ## Adding the section to the wiki
 
-Copy `lab-guide/` and `assets/images/lab-guide/` into the root of
+Copy `lab-guide/`, `assets/images/lab-guide/` and `assets/ASIO4ALL_2_22.exe` into the root of
 `rug-gmw/E-department-research-wiki` (not `_config.yml`, `_sass/` or `index.md`:
 the wiki has its own). Links from the guide to other wiki pages are absolute
 links to the live wiki, so they work in both places. The section appears in the sidebar as
