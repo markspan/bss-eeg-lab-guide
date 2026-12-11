@@ -92,11 +92,6 @@ Avoid all contact with the concentrate, and never use it undiluted on a cap.
 
 There are two cap dryers. Each is a plastic box with a fan, and holds two caps. **The cap goes inside, the connector and cable stay outside the box**, under the lid.
 
-| Dryer | Timer |
-|---|---|
-| Black lid | 1 hour, 2 hours, or continuous |
-| Blue lid | 30 minutes or 1 hour, on, off |
-
 Set the timer to **one hour**.
 
 **Both dryers full? Wait until there is room.** Do not leave caps lying around in H-171, wet or dry: a cap that is not in a dryer goes back to its own lab.
