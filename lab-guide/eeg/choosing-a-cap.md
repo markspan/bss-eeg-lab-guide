@@ -33,7 +33,7 @@ More electrodes means longer preparation and more chance of a bad channel. Use w
 | | eego (H-186) | TMSi Refa (H-176, H-180, H-184) |
 |---|---|---|
 | How the cap connects | Straight into the amplifier, through the cap's connector | Electrodes cabled to numbered sockets on a head box |
-| Who decides which electrode is on which channel | The cap | Whoever cabled the cap |
+| Who decides which electrode is on which channel | The cap | Whoever cabled the amplifier |
 | What you need | A cap with an eego connector, and the montage for that cap model | A cap with a TMSi connector, and the montage for that cap **and** that cabling |
 
 **The connector decides.** Our caps are mostly identical; what differs is the connector, which fits **either** an ANT eego **or** a TMSi Refa, never both. Take a cap with the connector for the amplifier in the lab you booked.
