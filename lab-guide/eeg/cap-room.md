@@ -97,7 +97,9 @@ There are two cap dryers. Each is a plastic box with a fan, and holds two caps. 
 | Black lid | 1 hour, 2 hours, or continuous |
 | Blue lid | 30 minutes or 1 hour, on, off |
 
-Set the timer to **one hour**. If both dryers are full, TODO.
+Set the timer to **one hour**.
+
+**Both dryers full? Wait until there is room.** Do not leave caps lying around in H-171, wet or dry: a cap that is not in a dryer goes back to its own lab.
 
 <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
   <figure style="margin: 0; text-align: center;">
