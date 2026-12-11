@@ -44,7 +44,7 @@ With an EyeLink, `eyetracker.log()` writes the message into the EDF file. Use on
 - **One EDF per session.** EyeLink file names are limited to 8 characters (letters, digits, underscore). Plan a short naming scheme, for example `S012B1`.
 - **Check the alignment** in the first pilot: the toolbox reports how well the events match.
 
-> **TODO:** does the EyeLink host PC also receive the EVT-2 lines as TTL input? If so, codes can be written to the EDF by hardware, which is more precise than messages. EyeLink model and sampling rate used in H-184.
+The EyeLink PC does **not** receive event codes by itself: only what your experiment sends to it ends up in the EDF. So program every alignment event twice, to the EEG and to the EyeLink. The EyeLink 1000 records at **1000 Hz**, so the eye data has 1 ms resolution.
 
 ## Further reading
 
