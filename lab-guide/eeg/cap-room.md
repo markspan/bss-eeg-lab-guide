@@ -57,6 +57,7 @@ We disinfect with **Gigasept FF (new)**, in a **2% working solution**:
 | 2 litres | 1960 ml | 40 ml (two caps full) |
 
 - **The working solution stays effective for 7 days.** Renew it after a week, or earlier when it is visibly dirty.
+- **Check the log next to the sink** before you use the solution: it shows when it was made. **When you make a new solution, write the date on the log.**
 - **Optional:** Gigasept FF soap, added to the working solution, improves cleaning.
 - **Wear gloves and eye protection** when you handle the concentrate. It causes serious eye damage and is harmful if inhaled. Keep the room ventilated.
 - **Never use the concentrate undiluted** on a cap.
@@ -65,8 +66,6 @@ We disinfect with **Gigasept FF (new)**, in a **2% working solution**:
   <img src="../../assets/images/lab-guide/gigasept-instructions.jpg" alt="Gigasept application instructions in English and Dutch" width="360">
   <figcaption><em>The Gigasept instructions above the sink</em></figcaption>
 </figure>
-
-> **TODO:** is there a log for when the solution was made up (the sheet next to the sink)? Then: "write the date on the log when you make a new solution".
 
 ## Drying
 

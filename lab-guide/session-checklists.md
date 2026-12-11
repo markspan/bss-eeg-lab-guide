@@ -57,6 +57,7 @@ Print this page, or keep it open on your phone. Tick every item, every session.
 - ☐ Data uploaded from **both** PCs to Unishare today (never leave it for later), copy checked, originals deleted, browser logged out
 - ☐ Data moved into your encrypted VeraCrypt container ([Encrypted storage](infrastructure/encrypted-storage.md))
 - ☐ Participant helped with washing out the gel; towel given
+- ☐ Gigasept solution less than 7 days old (see the log next to the sink); if you made a new one, date written on the log
 - ☐ Cap washed, disinfected (20 minutes, not longer) and in a dryer for one hour in H-171 ([Cap room and cap care](eeg/cap-room.md))
 - ☐ Blunt needles in the medical waste box; syringes in the plastic bin in the hall
 - ☐ Dry cap taken back to your own lab
