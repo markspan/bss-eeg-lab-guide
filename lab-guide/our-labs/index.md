@@ -72,7 +72,7 @@ Because the labs are the same, an experiment that runs in one lab runs in the ot
 
 ## Booking a lab
 
-1. **Book the lab** in the [lab booking calendars](../../research-workflow/lab-booking/index.md).
+1. **Book the lab** in the [lab booking calendars](https://rug-gmw.github.io/E-department-research-wiki/research-workflow/lab-booking/).
 2. **Always e-mail the lab managers and the lab administration** when you book:
    - lab managers: `lab-manager-bss@rug.nl`
    - lab administration: `lab-spaces-bss@rug.nl`

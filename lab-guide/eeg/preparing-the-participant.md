@@ -51,4 +51,4 @@ Name these channels in your [montage](montages.md), so that they arrive in your 
 
 ## Instructional videos
 
-Watch **Video 2: Setting up the cap** and **Video 3: Electrodes and gel** on the [EEG method page](../../tools-and-methods/methods/eeg.md) before your first session.
+Watch **Video 2: Setting up the cap** and **Video 3: Electrodes and gel** on the [EEG method page](https://rug-gmw.github.io/E-department-research-wiki/tools-and-methods/methods/eeg.html) before your first session.

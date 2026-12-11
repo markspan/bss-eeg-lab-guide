@@ -125,7 +125,7 @@ In H-184, send each code to the EyeLink as well. See [EEG and EyeLink](eeg-and-e
 
 ## Further reading
 
-- [OpenSesame on this wiki](../../tools-and-methods/building-experiments/opensesame.md)
+- [OpenSesame on this wiki](https://rug-gmw.github.io/E-department-research-wiki/tools-and-methods/building-experiments/opensesame.html)
 - [OpenSesame manual: timing](https://osdoc.cogsci.nl/4.1/manual/timing)
 - [OpenSesame manual: Python inline scripts](https://osdoc.cogsci.nl/4.1/manual/python/about)
 - [evtplugins documentation](https://markspan.github.io/evtplugins/)

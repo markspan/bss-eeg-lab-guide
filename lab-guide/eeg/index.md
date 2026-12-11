@@ -8,7 +8,7 @@ has_children: true
 
 # EEG in our labs
 
-This section follows an EEG session from choosing a cap to cleaning it. For what EEG is and what it measures, see the [EEG method page](../../tools-and-methods/methods/eeg.md).
+This section follows an EEG session from choosing a cap to cleaning it. For what EEG is and what it measures, see the [EEG method page](https://rug-gmw.github.io/E-department-research-wiki/tools-and-methods/methods/eeg.html).
 
 ## A session, step by step
 
@@ -37,7 +37,7 @@ The department's video series shows the whole workflow:
 6. Artifacts: eyes
 7. Artifacts: muscles
 
-The videos are linked from the [EEG method page](../../tools-and-methods/methods/eeg.md) and from the [lab introduction](https://link.gmw.rug.nl/labintro/).
+The videos are linked from the [EEG method page](https://rug-gmw.github.io/E-department-research-wiki/tools-and-methods/methods/eeg.html) and from the [lab introduction](https://link.gmw.rug.nl/labintro/).
 
 ## Pages in this section
 

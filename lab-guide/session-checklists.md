@@ -11,7 +11,7 @@ Print this page, or keep it open on your phone. Tick every item, every session.
 
 ## Once, before the study
 
-- ☐ Ethical approval and SONA or PPP approval are in place ([Research workflow](../research-workflow/index.md))
+- ☐ Ethical approval and SONA or PPP approval are in place ([Research workflow](https://rug-gmw.github.io/E-department-research-wiki/research-workflow/))
 - ☐ Lab chosen, cap model and montage chosen ([Our labs](our-labs/index.md), [Choosing a cap](eeg/choosing-a-cap.md))
 - ☐ Personal OpenSesame (no-installation version) with your plugins, for this experiment ([OpenSesame](event-codes/opensesame.md))
 - ☐ Software versions on the lab PC checked and written down
@@ -20,7 +20,7 @@ Print this page, or keep it open on your phone. Tick every item, every session.
 - ☐ Unishare folder and VeraCrypt container ready ([Lab network and data](infrastructure/network-and-data.md))
 - ☐ Lab booked within office hours, with time for preparation and cleaning
 - ☐ Neurostimulation: `lab-spaces-bss@rug.nl` informed at least two weeks before the pilot, so H-180 can be equipped
-- ☐ E-mail sent to `lab-manager-bss@rug.nl` and `lab-spaces-bss@rug.nl`: which lab, which disposables, total duration of the study ([Book a lab](../research-workflow/lab-booking/index.md))
+- ☐ E-mail sent to `lab-manager-bss@rug.nl` and `lab-spaces-bss@rug.nl`: which lab, which disposables, total duration of the study ([Book a lab](https://rug-gmw.github.io/E-department-research-wiki/research-workflow/lab-booking/))
 - ☐ Trained by lab support, or by a colleague who has been
 
 ## Before the participant arrives (about 30 minutes)

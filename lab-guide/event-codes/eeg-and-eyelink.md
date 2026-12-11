@@ -48,7 +48,7 @@ With an EyeLink, `eyetracker.log()` writes the message into the EDF file. Use on
 
 ## Further reading
 
-- [Eye-tracking manual on this wiki](../../tools-and-methods/methods/eyetracking.md)
+- [Eye-tracking manual on this wiki](https://rug-gmw.github.io/E-department-research-wiki/tools-and-methods/methods/eyetracking.html)
 - [OpenSesame manual: PyGaze](https://osdoc.cogsci.nl/4.1/manual/eyetracking/pygaze)
 - [OpenSesame manual: EyeLink](https://osdoc.cogsci.nl/4.1/manual/eyetracking/eyelink)
 - Dimigen, O., Sommer, W., Hohlfeld, A., Jacobs, A. M., & Kliegl, R. (2011). Coregistration of eye movements and EEG in natural reading: Analyses and review. *Journal of Experimental Psychology: General, 140*(4), 552-572. [https://doi.org/10.1037/a0023885](https://doi.org/10.1037/a0023885)

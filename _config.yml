@@ -1,0 +1,36 @@
+# Jekyll configuration for the stand-alone BSS EEG lab guide site.
+# The pages are written for the E-department research wiki
+# (rug-gmw/E-department-research-wiki) and use the same theme and colours,
+# so they can be copied into that wiki unchanged.
+
+title: BSS EEG lab guide
+description: How the EEG and eye-tracking labs of the Faculty of Behavioural and Social Sciences (University of Groningen) are built and used
+
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+
+url: https://markspan.github.io
+baseurl: /bss-eeg-lab-guide
+
+color_scheme: groningen
+search_enabled: true
+heading_anchors: true
+
+aux_links:
+  "E-department research wiki": https://rug-gmw.github.io/E-department-research-wiki/
+  "Source on GitHub": https://github.com/markspan/bss-eeg-lab-guide
+
+footer_content: "Text and images: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Faculty of Behavioural and Social Sciences, University of Groningen."
+
+relative_links:
+  enabled: true
+  collections: false
+
+# Not part of the site.
+exclude:
+  - README.md
+  - LICENSE
+  - tools/
+  - preview/

@@ -17,10 +17,10 @@ This guide describes how the EEG and eye-tracking labs of the department are bui
 
 | Lab | EEG amplifier | EEG channels | Eye tracker | Booking |
 |---|---|---|---|---|
-| [H-176](our-labs/h-176.md) | TMSi Refa, BCI | 32 | none | [Book a lab](../research-workflow/lab-booking/index.md) |
-| [H-180](our-labs/h-180.md) | TMSi Refa, neurostimulation | 64 | none | [Book a lab](../research-workflow/lab-booking/index.md) |
-| [H-184](our-labs/h-184.md) | TMSi Refa | 32 | EyeLink | [Book a lab](../research-workflow/lab-booking/index.md) |
-| [H-186](our-labs/h-186.md) | ANT eego | 64 | none | [Book a lab](../research-workflow/lab-booking/index.md) |
+| [H-176](our-labs/h-176.md) | TMSi Refa, BCI | 32 | none | [Book a lab](https://rug-gmw.github.io/E-department-research-wiki/research-workflow/lab-booking/) |
+| [H-180](our-labs/h-180.md) | TMSi Refa, neurostimulation | 64 | none | [Book a lab](https://rug-gmw.github.io/E-department-research-wiki/research-workflow/lab-booking/) |
+| [H-184](our-labs/h-184.md) | TMSi Refa | 32 | EyeLink | [Book a lab](https://rug-gmw.github.io/E-department-research-wiki/research-workflow/lab-booking/) |
+| [H-186](our-labs/h-186.md) | ANT eego | 64 | none | [Book a lab](https://rug-gmw.github.io/E-department-research-wiki/research-workflow/lab-booking/) |
 | [H-171](eeg/cap-room.md) | Cap preparation and cleaning room | | | |
 
 All four labs are built the same way: a sound-muffled **subject room** and a **researcher room** with two computers. They all record with our modified version of OpenViBE ([OpenViBE UG](eeg/recording-with-openvibe.md)), and they all send event codes through an [EventExchanger (EVT-2)](infrastructure/event-exchanger.md).

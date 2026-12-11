@@ -1,0 +1,33 @@
+// Make the sidebar narrower
+.side-bar {
+  width: 220px;
+}
+
+// Give the main content a bit more room
+@media (min-width: 50rem) {
+  .main {
+    margin-left: 220px; // must match sidebar width
+    max-width: 1600;  // makes page wider
+  }
+}
+
+// Slightly soften the page look
+.main-content-wrap {
+  padding-left: 2rem;
+  padding-right: 2rem;
+  max-width: 100%;
+}
+
+// Make links red on hover too
+a {
+  color: #b31b1b;
+}
+
+a:hover {
+  color: #8f1515;
+}
+
+// Optional: slightly tighten sidebar title spacing
+.site-title {
+  line-height: 1.15;
+}
