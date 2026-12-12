@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">
   <title>Signal flow in a lab: subject room and researcher room</title>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5a5a5a"/></marker>
     <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c98a00"/></marker>
+    <marker id="au" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a7f62"/></marker>
     <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b31b1b"/></marker>
     <style>
       .room{fill:#fcf8f8;stroke:#c9bdbd;stroke-width:1.5}
@@ -86,6 +87,16 @@
   <path class="dv" d="M840,320 V124" marker-end="url(#a)"/>
   <path class="dv" d="M790,320 V136 H306 V124" marker-end="url(#a)"/>
 
+  <!-- audio: stimulus PC -> UM2 (USB) -> speakers in the subject room -->
+  <rect class="box" x="236" y="252" width="150" height="40" rx="6"/>
+  <text class="t" x="311" y="270" text-anchor="middle">Speakers</text>
+  <text class="s" x="311" y="285" text-anchor="middle">audio stimuli</text>
+  <rect class="box" x="466" y="400" width="82" height="40" rx="6"/>
+  <text class="t" x="507" y="418" text-anchor="middle">UM2</text>
+  <text class="s" x="507" y="433" text-anchor="middle">USB audio</text>
+  <path d="M507,390 V397" fill="none" stroke="#2a7f62" stroke-width="2"/>
+  <path d="M466,420 H428 V272 H390" fill="none" stroke="#2a7f62" stroke-width="2" marker-end="url(#au)"/>
+
   <!-- responses -->
   <path class="w" d="M386,215 H436 V355 H476" marker-end="url(#a)"/>
   <text class="s" x="442" y="290" transform="rotate(90 442 290)">USB</text>
@@ -94,8 +105,7 @@
   <path class="ev" d="M560,390 V446" marker-end="url(#r)"/>
   <text class="s" x="566" y="424" fill="#b31b1b">USB</text>
   <path class="ev" d="M480,475 H418 V330 H214" marker-end="url(#r)"/>
-  <text x="226" y="290" fill="#b31b1b" font-size="12" font-weight="600">event codes 1-255</text>
-  <text class="s" x="226" y="306" fill="#b31b1b">8 trigger lines</text>
+  <text x="226" y="321" fill="#b31b1b" font-size="11.5" font-weight="600">event codes 1-255, 8 trigger lines</text>
 
   <!-- data path -->
   <path class="w" d="M130,360 V518 H700 V365 H756" marker-end="url(#a)"/>
@@ -103,10 +113,11 @@
   <path class="w" d="M840,390 V446" marker-end="url(#a)"/>
 
   <!-- legend -->
-  <g transform="translate(466,552)">
+  <g transform="translate(40,586)">
     <line x1="0" y1="0" x2="26" y2="0" class="ev"/><text class="s" x="32" y="4">event codes</text>
     <line x1="112" y1="0" x2="138" y2="0" class="dv"/><text class="s" x="144" y="4">video</text>
     <line x1="196" y1="0" x2="222" y2="0" class="w"/><text class="s" x="228" y="4">data, responses</text>
     <line x1="330" y1="0" x2="356" y2="0" stroke="#c98a00" stroke-width="2"/><text class="s" x="362" y="4">photodiode</text>
+    <line x1="446" y1="0" x2="472" y2="0" stroke="#2a7f62" stroke-width="2"/><text class="s" x="478" y="4">audio</text>
   </g>
 </svg>
