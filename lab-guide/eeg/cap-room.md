@@ -41,8 +41,9 @@ Clean the cap directly after the session. Dried gel is much harder to remove and
 
 1. **Disconnect the cap** from the amplifier or head box.
 2. **Remove the stickers** from the loose electrodes (mastoids, EOG).
-3. **Rinse the cap in warm soapy water.** Keep the connector out of the water: it must stay dry.
-4. **Clean every electrode** with a toothbrush, and the electrode openings with a small stick brush. Do not scratch the electrode surface.
+3. **Rinse the cap in lukewarm soapy water.** Keep the connector out of the water: it must stay dry.
+4. **Clean the electrode openings** carefully with the small stick brush. **Clean the inside of the electrodes with running water only**: let the water from the tap rinse out the gel. Do not touch the electrode surface with a brush or any other tool.
+   > **Water temperature: lukewarm, never hot.** The waveguard manual gives a maximum of **50 °C** (60 °C only for a short rinse). Hotter water damages the cap. The tap in H-171 also gives hot water, so check the temperature before the cap goes under it.
 5. **Rinse in clear water.**
 6. **Disinfect: put the cap in the Gigasept solution for 20 minutes, not longer.** Make sure the whole cap and every electrode is wet. Longer soaking does not disinfect better; it wears the cap.
 7. **Rinse in clear water** again, carefully, until no disinfectant is left.
