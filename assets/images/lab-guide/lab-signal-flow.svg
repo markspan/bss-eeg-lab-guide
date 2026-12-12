@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">
   <title>Signal flow in a lab: subject room and researcher room</title>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5a5a5a"/></marker>
@@ -17,9 +17,9 @@
   </defs>
 
   <!-- rooms -->
-  <rect class="room" x="16" y="16" width="388" height="548" rx="10"/>
+  <rect class="room" x="16" y="16" width="388" height="608" rx="10"/>
   <text class="h" x="32" y="42">Subject room (sound-muffled)</text>
-  <rect class="room" x="450" y="16" width="494" height="548" rx="10"/>
+  <rect class="room" x="450" y="16" width="494" height="608" rx="10"/>
   <text class="h" x="466" y="42">Researcher room</text>
 
   <!-- subject room -->
@@ -63,13 +63,13 @@
   <text class="t" x="560" y="222" text-anchor="middle">DVI splitter</text>
   <text class="s" x="560" y="239" text-anchor="middle">dual-link</text>
 
-  <rect class="box" x="480" y="320" width="160" height="70" rx="6"/>
-  <text class="t" x="560" y="349" text-anchor="middle">Stimulus PC</text>
-  <text class="s" x="560" y="367" text-anchor="middle">OpenSesame, MATLAB, Python</text>
+  <rect class="box" x="480" y="285" width="160" height="70" rx="6"/>
+  <text class="t" x="560" y="314" text-anchor="middle">Stimulus PC</text>
+  <text class="s" x="560" y="332" text-anchor="middle">OpenSesame, MATLAB, Python</text>
 
-  <rect class="key" x="480" y="450" width="160" height="50" rx="6"/>
-  <text class="t" x="560" y="472" text-anchor="middle">EventExchanger</text>
-  <text class="s" x="560" y="489" text-anchor="middle">EVT-2</text>
+  <rect class="key" x="480" y="510" width="160" height="50" rx="6"/>
+  <text class="t" x="560" y="532" text-anchor="middle">EventExchanger</text>
+  <text class="s" x="560" y="549" text-anchor="middle">EVT-2</text>
 
   <rect class="box" x="760" y="320" width="160" height="70" rx="6"/>
   <text class="t" x="840" y="349" text-anchor="middle">Acquisition PC</text>
@@ -80,8 +80,8 @@
   <text class="s" x="840" y="489" text-anchor="middle">and internet</text>
 
   <!-- video -->
-  <path class="dv" d="M560,320 V254" marker-end="url(#a)"/>
-  <text class="s" x="566" y="292">DVI</text>
+  <path class="dv" d="M560,285 V254" marker-end="url(#a)"/>
+  <text class="s" x="566" y="274">DVI</text>
   <path class="dv" d="M560,200 V124" marker-end="url(#a)"/>
   <path class="dv" d="M480,225 H462 V150 H130 V124" marker-end="url(#a)"/>
   <path class="dv" d="M840,320 V124" marker-end="url(#a)"/>
@@ -91,35 +91,39 @@
   <rect class="box" x="236" y="252" width="150" height="40" rx="6"/>
   <text class="t" x="311" y="270" text-anchor="middle">Speakers</text>
   <text class="s" x="311" y="285" text-anchor="middle">audio stimuli</text>
-  <rect class="box" x="466" y="400" width="82" height="40" rx="6"/>
-  <text class="t" x="507" y="418" text-anchor="middle">UM2</text>
-  <text class="s" x="507" y="433" text-anchor="middle">USB audio</text>
-  <path d="M507,390 V397" fill="none" stroke="#2a7f62" stroke-width="2"/>
-  <path d="M466,420 H428 V272 H390" fill="none" stroke="#2a7f62" stroke-width="2" marker-end="url(#au)"/>
+  <rect class="box" x="466" y="385" width="96" height="40" rx="6"/>
+  <text class="t" x="514" y="403" text-anchor="middle">UM2</text>
+  <text class="s" x="514" y="418" text-anchor="middle">USB audio</text>
+  <path d="M514,355 V381" fill="none" stroke="#2a7f62" stroke-width="2" marker-end="url(#au)"/>
+  <path d="M466,405 H428 V272 H390" fill="none" stroke="#2a7f62" stroke-width="2" marker-end="url(#au)"/>
 
-  <!-- optional headphones for the researcher, from the UM2 (hops over the event line) -->
-  <rect class="box" x="590" y="400" width="104" height="40" rx="6" stroke-dasharray="4 3"/>
-  <text class="t" x="642" y="418" text-anchor="middle">Headphones</text>
-  <text class="s" x="642" y="433" text-anchor="middle">optional</text>
-  <path d="M548,420 H555 A5,5 0 0 1 565,420 H586" fill="none" stroke="#2a7f62" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#au)"/>
+  <!-- optional headphones for the researcher, from the UM2 -->
+  <rect class="box" x="466" y="447" width="96" height="40" rx="6" stroke-dasharray="4 3"/>
+  <text class="t" x="514" y="465" text-anchor="middle">Headphones</text>
+  <text class="s" x="514" y="480" text-anchor="middle">optional</text>
+  <path d="M514,425 V443" fill="none" stroke="#2a7f62" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#au)"/>
+
+  <!-- stimulus PC on the lab network too (hops over the data line) -->
+  <path class="w" d="M640,320 H730 V360 A5,5 0 0 1 730,370 V475 H756" marker-end="url(#a)"/>
+  <text class="s" x="736" y="430" transform="rotate(90 736 430)">network</text>
 
   <!-- responses -->
-  <path class="w" d="M386,215 H436 V355 H476" marker-end="url(#a)"/>
-  <text class="s" x="442" y="290" transform="rotate(90 442 290)">USB</text>
+  <path class="w" d="M386,215 H436 V320 H476" marker-end="url(#a)"/>
+  <text class="s" x="442" y="258" transform="rotate(90 442 258)">USB</text>
 
   <!-- event path -->
-  <path class="ev" d="M560,390 V446" marker-end="url(#r)"/>
-  <text class="s" x="566" y="400" fill="#b31b1b">USB</text>
-  <path class="ev" d="M480,475 H418 V330 H214" marker-end="url(#r)"/>
+  <path class="ev" d="M600,355 V506" marker-end="url(#r)"/>
+  <text class="s" x="606" y="440" fill="#b31b1b">USB</text>
+  <path class="ev" d="M480,535 H418 V330 H214" marker-end="url(#r)"/>
   <text x="226" y="321" fill="#b31b1b" font-size="11.5" font-weight="600">event codes 1-255, 8 trigger lines</text>
 
   <!-- data path -->
-  <path class="w" d="M130,360 V518 H700 V365 H756" marker-end="url(#a)"/>
-  <text class="s" x="140" y="536">EEG and trigger channel, sample by sample</text>
+  <path class="w" d="M130,360 V578 H700 V365 H756" marker-end="url(#a)"/>
+  <text class="s" x="140" y="596">EEG and trigger channel, sample by sample</text>
   <path class="w" d="M840,390 V446" marker-end="url(#a)"/>
 
   <!-- legend -->
-  <g transform="translate(40,586)">
+  <g transform="translate(40,646)">
     <line x1="0" y1="0" x2="26" y2="0" class="ev"/><text class="s" x="32" y="4">event codes</text>
     <line x1="112" y1="0" x2="138" y2="0" class="dv"/><text class="s" x="144" y="4">video</text>
     <line x1="196" y1="0" x2="222" y2="0" class="w"/><text class="s" x="228" y="4">data, responses</text>

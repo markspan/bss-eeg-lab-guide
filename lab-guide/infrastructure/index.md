@@ -20,7 +20,7 @@ Each lab has two PCs in the researcher room, and they are kept apart on purpose.
 |---|---|---|
 | Job | Runs the experiment, collects responses, sends event codes | Records the EEG, nothing else |
 | Software | OpenSesame, MATLAB with Psychtoolbox, Python, pyevt | OpenViBE UG (acquisition server and Designer), Charmeleon |
-| Connected to | EventExchanger, DVI splitter, keyboard, mouse, button boxes | EEG amplifier, its own monitor, a second input of the subject-room monitor, the internet |
+| Connected to | EventExchanger, DVI splitter, keyboard, mouse, button boxes, UM2 audio interface, the lab network | EEG amplifier, its own monitor, a second input of the subject-room monitor, the internet |
 | Monitors | One in the researcher room and the subject-room monitor, showing the same image | One in the researcher room; the subject-room monitor when its input selector is set to it |
 
 Why two PCs? An experiment that draws stimuli at 120 Hz and a recording that must not lose a single sample both want the computer's full attention. On separate PCs, a heavy stimulus cannot make the recording drop samples, and a busy recording cannot make a stimulus late.
