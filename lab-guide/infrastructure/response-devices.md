@@ -25,7 +25,7 @@ The **RSP-12x** family (the RSP-12A in the photo is one of them) comes in many c
 | **Keyboard** | Typed answers, many response options, instructions ("press space") | A USB keyboard adds a variable delay of several milliseconds to every response |
 | **Mouse** | Pointing, sliders, rating scales | Arm movement can cause muscle and movement artefacts in the EEG |
 
-For reaction-time studies, prefer a button box. For EEG in general, keep responses small: finger presses, no reaching, no typing during trials.
+For reaction-time studies, a button box is usually the better choice. For EEG in general, small responses such as finger presses cause the fewest artefacts.
 
 ## Button boxes in OpenSesame
 
@@ -57,4 +57,4 @@ In MATLAB, the .NET library offers `WaitForDigEvents(allowedLines, timeoutMs)`. 
 
 Button presses do **not** reach the EEG by themselves. If you want responses in your recording (for response-locked ERPs, or to check reaction times against the EEG), **your experiment must send an event code at each response**, just like for a stimulus. Log the response in your behavioural output as well.
 
-**Watch out for overlapping codes.** A response often comes while the stimulus code is still being pulsed, or two responses come close together. What the EVT-2 does with overlapping pulses is undefined: older devices can lose every later code, newer ones drop the second code. Make sure your code never sends a pulse before the previous one has ended; see [Designing event codes](../event-codes/designing-event-codes.md).
+**Overlapping codes.** A response often comes while the stimulus code is still being pulsed, or two responses come close together. What the EVT-2 does with overlapping pulses is undefined: older devices can lose every later code, newer ones drop the second code. Make sure your code never sends a pulse before the previous one has ended; see [Designing event codes](../event-codes/designing-event-codes.md).

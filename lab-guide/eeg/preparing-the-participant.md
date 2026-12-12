@@ -8,7 +8,7 @@ nav_order: 3
 
 # Preparing the participant
 
-Good data is made in the first half hour. This page takes you from a participant without a cap to a cap ready for the [impedance check](impedance.md).
+Careful preparation has a large effect on data quality. This page describes the steps from a participant without a cap to a cap ready for the [impedance check](impedance.md).
 
 ## What you need
 

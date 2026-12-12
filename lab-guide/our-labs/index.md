@@ -68,12 +68,12 @@ Because the labs are the same, an experiment that runs in one lab runs in the ot
 - **Neurostimulation?** Use H-180, and tell `lab-spaces-bss@rug.nl` at least two weeks before your pilot: the room has to be equipped first.
 - **Which cap do you want to use?** On the eego in H-186 a waveguard cap plugs straight in, and the cap fixes which electrode is on which channel. On a Refa the cap is cabled to a head box, so the [montage](../eeg/montages.md) must match the cabling. See [Choosing a cap](../eeg/choosing-a-cap.md).
 - **Do you need extra channels (EOG, ECG, EMG, GSR)?** Every amplifier has bipolar (BIP) inputs; the Refa also has auxiliary (AUX) inputs. See [Montages](../eeg/montages.md).
-- **Stay in one lab for the whole study.** Amplifiers differ in noise, sampling rate and reference. Do not mix labs within a study unless you have checked that this does not matter for your analysis.
+- **Staying in one lab for the whole study is recommended.** Amplifiers differ in noise, sampling rate and reference. If you do mix labs within a study, check that this does not matter for your analysis.
 
 ## Booking a lab
 
 1. **Book the lab** in the [lab booking calendars](https://rug-gmw.github.io/E-department-research-wiki/research-workflow/lab-booking/).
-2. **Always e-mail the lab managers and the lab administration** when you book:
+2. **E-mail the lab managers and the lab administration** when you book:
    - lab managers: `lab-manager-bss@rug.nl`
    - lab administration: `lab-spaces-bss@rug.nl`
 

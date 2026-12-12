@@ -31,7 +31,7 @@ The same hardware family is used for other devices: the RSP-12x button boxes, th
 
 ## Reading the LEDs
 
-The EVT-2 shows what it is doing. Look at it when codes do not arrive: it tells you on which side of the box the problem is.
+The EVT-2 shows what it is doing. When codes do not arrive, the LEDs can help you find out on which side of the box the problem is.
 
 | LED | Meaning |
 |---|---|
@@ -54,7 +54,7 @@ Every EVT-2 carries a label with its name and **serial number**. Use the serial 
 | **Clear** | All lines go to 0 | At the start of the experiment, and after a Write |
 | **Invert** | The lines named in your code flip | Rarely needed |
 
-**Use Pulse.** With Write, two identical codes in a row produce one event only, because the lines never return to 0 in between. And a code that is never cleared makes every later code wrong.
+**Pulse is the recommended mode.** With Write, two identical codes in a row produce one event only, because the lines never return to 0 in between. And a code that is never cleared makes every later code wrong.
 
 ## Software for the EVT-2
 

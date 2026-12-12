@@ -54,7 +54,7 @@ Print this page, or keep it open on your phone. Tick every item, every session.
 
 - ☐ Experiment ended, then the scenario stopped, then the acquisition server
 - ☐ Recording opens; number of codes matches the log
-- ☐ Data uploaded from **both** PCs to Unishare today (never leave it for later), copy checked, originals deleted, browser logged out
+- ☐ Data uploaded from **both** PCs to Unishare today, copy checked, originals deleted, browser logged out
 - ☐ Data moved into your encrypted VeraCrypt container ([Encrypted storage](infrastructure/encrypted-storage.md))
 - ☐ Participant helped with washing out the gel; towel given
 - ☐ Gigasept solution less than 7 days old (see the log next to the sink); if you made a new one, date written on the log

@@ -54,7 +54,7 @@ evt.close()
 
 ## A reusable trigger class
 
-Wrap the device in a small class that fails loudly, so that a missing EventExchanger stops the experiment before the participant starts, and that **never lets two pulses overlap** (see [Designing event codes](designing-event-codes.md)):
+It can help to wrap the device in a small class that stops the experiment when the EventExchanger is missing (before the participant starts), and that **prevents overlapping pulses** (see [Designing event codes](designing-event-codes.md)):
 
 ```python
 """triggers.py: event codes through an EventExchanger (EVT-2)."""
@@ -83,7 +83,7 @@ class Triggers:
         gap_ms: Minimum time between the end of one pulse and the next one;
             at least two full samples at the sampling rate.
         dummy: If True, print codes instead of sending them (for testing
-            without hardware). Never use dummy mode in the lab.
+            without hardware). Not for use in the lab.
     """
 
     def __init__(self, device_name: str = 'EventExchanger', pulse_ms: int = 10,

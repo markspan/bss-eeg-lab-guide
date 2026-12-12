@@ -38,7 +38,7 @@ So there is one source of truth: name the electrodes once, and the impedance che
   </figure>
 </div>
 
-**On an eego** (H-186) the cap plugs into the amplifier through a fixed connector, so the cap decides which electrode is on which channel. The montage is **semi-fixed**: take the montage for the cap model, and only switch off electrodes you do not want. Do not renumber EEG channels on an eego: that does not move the electrode, it gives the channel the wrong name.
+**On an eego** (H-186) the cap plugs into the amplifier through a fixed connector, so the cap decides which electrode is on which channel. The montage is **semi-fixed**: take the montage for the cap model, and only switch off electrodes you do not want. Renumbering EEG channels on an eego does not move the electrode; it only gives the channel the wrong name.
 
 | | TMSi Refa | eego |
 |---|---|---|
@@ -70,7 +70,7 @@ These files are read-only. Open one in Charmeleon, check it, and **Save Montage 
 
 > **TODO:** which library montage belongs to which lab and cap. Which head boxes are in use: numbered ("System B") or labelled by 10/20 position ("EEG24U-4"), and do sockets 33 to 40 on the numbered box carry BIP1 to BIP4 and AUX1 to AUX4?
 
-## Do not forget the photodiode
+## The photodiode channel
 
 Every subject-room monitor has a photodiode, recorded on an **AUX** channel. Like every channel, it is only recorded when the montage names it. If you make your own montage, keep the photodiode channel in it (for example `Photo` on an AUX input).
 

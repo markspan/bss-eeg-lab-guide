@@ -20,14 +20,14 @@ We use **VeraCrypt**. It is installed on every university workplace PC (UWP), an
 
 **Where you can find it** The desktop is a suitable place, as is the documents folder of the acquisition pc.
 
-Storing personal data on portable media (external drives, USB sticks) is rarely a good idea. If you must, always encrypt it.
+Storing personal data on portable media (external drives, USB sticks) is rarely a good idea. If you do, encrypt it.
 
 ## Make a container (once)
 
 1. Start VeraCrypt and click **Create Volume**. The Volume Creation Wizard opens.
 2. Choose **Create an encrypted file container**. This is the right choice in almost all cases.
    - For a portable drive you can encrypt the whole drive instead: *Encrypt a non-system partition/drive*.
-   - **Never** choose to encrypt the system partition. If you lose the key, all data on the PC is gone for good, and the PC no longer starts. For encrypting a whole laptop, other tools such as BitLocker are better suited; ask the CIT.
+   - Do **not** choose to encrypt the system partition. If you lose the key, all data on the PC is gone for good, and the PC no longer starts. For encrypting a whole laptop, other tools such as BitLocker are better suited; ask the CIT.
 3. Choose **Standard VeraCrypt volume** (not a hidden volume).
 4. Choose the **location** of the container file, for example on your Y drive.
 5. Keep the default **encryption algorithm**. It is more than secure enough.

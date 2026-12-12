@@ -7,7 +7,7 @@ nav_order: 6
 
 # Troubleshooting
 
-Start at the symptom. If the fix is not here, or the problem is in the hardware, contact lab support: their details are on screen in every lab. Do not open equipment or swap cables.
+Start at the symptom. If the fix is not here, or the problem is in the hardware, contact lab support: their details are on screen in every lab. Please leave opening equipment and changing cables to lab support.
 
 ## Event codes
 
@@ -38,7 +38,7 @@ Start at the symptom. If the fix is not here, or the problem is in the hardware,
 | Acquisition server: note is red, Play does not start | The montage cannot be used, or the driver cannot open the amplifier. The note says why |
 | eego: channel list cannot be read | Charmeleon still holds the amplifier. Close Charmeleon, then open the driver settings again |
 | "Port in use" when starting the acquisition server | Another acquisition server is already running. Close it |
-| Lost samples climb during the recording | The acquisition PC is busy. Close other programs; never copy files during a recording |
+| Lost samples climb during the recording | The acquisition PC is busy. Close other programs, and avoid copying files during a recording |
 | OpenSesame: `NameError: name '...' is not defined` in an inline script's Run tab | The object is created nowhere before it is used. Build it in the Prepare tab of the same inline_script, or in an earlier item. See [OpenSesame](event-codes/opensesame.md) |
 | Where are the error messages? | `%APPDATA%\OpenVIBE-4.0\log\` on the acquisition PC |
 
@@ -52,7 +52,7 @@ Start at the symptom. If the fix is not here, or the problem is in the hardware,
 | Photodiode channel missing from the file | It is only recorded when the montage names its AUX channel. See [Montages](eeg/montages.md) |
 | Photodiode channel flat | No white patch drawn under the diode, or the patch is in the wrong place |
 | Stimulus durations vary by a frame | Durations not planned in frames, or a busy stimulus PC. See [PCs and displays](infrastructure/pcs-and-displays.md) |
-| Psychtoolbox sync failure | Do not skip the sync tests. Report it |
+| Psychtoolbox sync failure | Skipping the sync tests hides the problem rather than solving it. Report it |
 
 ## Data
 

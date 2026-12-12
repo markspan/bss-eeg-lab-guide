@@ -35,18 +35,18 @@ Read more in [How a lab is wired](infrastructure/index.md).
 
 ---
 
-## House rules
+## How we use the labs
 
-These rules hold in every lab. They exist to protect participants, data and equipment.
+These agreements hold in every lab. They protect participants, data and equipment, and they make the labs work for everyone who uses them.
 
-1. **No data stays on a lab PC.** Anyone can delete files there, at any time. Lab PCs have no login, no virus scanner and sit on a separate lab network. Back up every day you record: transfer your data over the network (Unishare is advised) at the end of every session, delete it from the lab PC, and keep it on an encrypted drive while the study runs. See [Lab network and data](infrastructure/network-and-data.md).
-2. **USB sticks and drives do not work** on lab PCs. This is by design. Do not ask for an exception.
-3. **Book properly.** Book in the calendar, and always e-mail the lab managers and lab administration. See [Booking a lab](our-labs/index.md).
+1. **Data should not stay on a lab PC.** Anyone can delete files there, at any time, and lab PCs have no login, no virus scanner and sit on a separate lab network. We ask you to transfer your data over the network (Unishare is advised) at the end of every session, or at least every day you record, to delete it from the lab PC, and to keep it on an encrypted drive while the study runs. See [Lab network and data](infrastructure/network-and-data.md).
+2. **USB sticks and drives do not work** on lab PCs. This is intentional, to keep the lab network safe.
+3. **Booking.** Book in the calendar, and send an e-mail to the lab managers and the lab administration. See [Booking a lab](our-labs/index.md).
 4. **Test before you collect data.** Run your experiment in the lab, with the amplifier connected, and check that every event code arrives in the recording, before you invite participants. See [Checking your event codes](event-codes/verifying.md).
-5. **Do not change the lab setup.** Do not swap cables, move the amplifier or change display settings (resolution, refresh rate). Software can be upgraded by anyone, so check the versions on the PC and write them down; run OpenSesame from your own copy ([PCs and displays](infrastructure/pcs-and-displays.md)).
+5. **Keep the lab setup as it is.** Cables, the amplifier's position and the display settings (resolution, refresh rate) are set up for all users; if your study needs something different, please ask lab support. Software can be upgraded by anyone, so it helps to check the versions on the PC and write them down. We recommend running OpenSesame from your own copy ([PCs and displays](infrastructure/pcs-and-displays.md)).
 6. **Clean the cap on the same day.** Caps are washed and disinfected in [H-171](eeg/cap-room.md) directly after the session.
 7. **Leave the lab the way you would want to find it.** PCs tidy, cables tidy, gel and syringes back, waste in the bin. You are allowed to clean up other people's mess. **Bins are only emptied in the hallway:** if a bin in the lab is full, empty it into a bin in the hallway.
-8. **Report problems** to lab support, even small ones. A problem you work around today ruins someone else's session tomorrow. The same goes for supplies: ask for restocking **before** something runs out.
+8. **Report problems** to lab support, also small ones, so they can be fixed for the next user. The same goes for supplies: please ask for restocking before something runs out.
 
 **Lab support:** the contact details are shown on screen in every lab.
 

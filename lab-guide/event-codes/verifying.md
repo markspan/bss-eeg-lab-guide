@@ -8,7 +8,7 @@ nav_order: 6
 
 # Checking your event codes
 
-Do this **before your first participant**, and again whenever you change the experiment. It takes half an hour, and it is the difference between a study and a pile of unusable files.
+We recommend doing this **before your first participant**, and again whenever you change the experiment. It takes about half an hour, and it catches problems that would otherwise only show up during analysis.
 
 ## 1. Do all codes arrive?
 

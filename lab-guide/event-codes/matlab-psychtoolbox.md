@@ -73,7 +73,7 @@ Points to note:
 
 - **Send after `Screen('Flip')`.** `Flip` returns when the new image has started to appear, so a code sent on the next line is as close to the stimulus as software can get.
 - **Plan in frames.** At 120 Hz one frame is 8.33 ms. Ask for a flip half a frame before the moment you want (`- 0.5 * ifi`) so it is not one frame late.
-- **Keep the sync tests on.** `Screen('Preference', 'SkipSyncTests', 1)` is fine while you write your code on a laptop, never in the lab: without the tests, Psychtoolbox cannot promise that `Flip` times are right.
+- **Keep the sync tests on.** `Screen('Preference', 'SkipSyncTests', 1)` is fine while you write your code on a laptop, but not for data collection: without the tests, Psychtoolbox cannot promise that `Flip` times are right.
 - **Store `tOnset`** in your behavioural output, together with the code you sent.
 
 ## Reading a button box

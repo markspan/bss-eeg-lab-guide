@@ -22,8 +22,8 @@ All labs record with **OpenViBE UG**: our modified version of OpenViBE 4.0 ([git
 1. **Start the acquisition server.**
 2. **Choose the driver:** *TMSi* (Refa labs) or *eego* (H-186). Open its settings.
    - **Montage:** the montage for your cap (see [Montages](montages.md)). Check the note under the settings: blue is fine.
-   - **Sampling rate:** your choice; the TMSi driver starts at 512 Hz. Choose it for your study and keep it the same for every participant:
-     - at least four to five times the highest frequency you want to analyse (512 Hz is plenty for ERPs and for frequencies up to about 100 Hz);
+   - **Sampling rate:** chosen by you; the TMSi driver starts at 512 Hz. Keeping it the same for every participant is recommended. Some considerations:
+     - at least four to five times the highest frequency you want to analyse (512 Hz is generally sufficient for ERPs and for frequencies up to about 100 Hz);
      - higher if you need fine timing or high frequencies (EMG, high gamma);
      - remember that event-code pulses must last at least two samples (see [Designing event codes](../event-codes/designing-event-codes.md)).
    - **Trigger channel** (TMSi): leave empty, so the first digital channel is used.
@@ -38,7 +38,7 @@ All labs record with **OpenViBE UG**: our modified version of OpenViBE 4.0 ([git
 
 ## Your recording scenario
 
-There is no standard scenario on the lab PCs: **make your own**, once, before your pilot. Then you know exactly what it does, and you can archive it with your data, like your [personal OpenSesame](../event-codes/opensesame.md).
+There is no standard scenario on the lab PCs: researchers make their own, once, before the pilot. That way you know what it does, and you can archive it with your data, like your [personal OpenSesame](../event-codes/opensesame.md).
 
 A minimal recording scenario has three boxes:
 

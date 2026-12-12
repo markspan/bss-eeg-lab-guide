@@ -10,7 +10,7 @@ nav_order: 4
 
 ## The short version
 
-**Data never stays on a lab PC.** At the end of every session, transfer it over the network to your own computer (**Unishare** is the advised route), check that the copy is complete, and only then remove it from the lab PC. While the study runs, keep it on an **encrypted drive**.
+**Data should not stay on a lab PC.** At the end of every session, transfer it over the network to your own computer (**Unishare** is the advised route), check that the copy is complete, and only then remove it from the lab PC. While the study runs, keep it on an **encrypted drive**.
 
 ## Why
 
@@ -20,11 +20,11 @@ Lab PCs are built for timing, not for security:
 - they run **no virus scanner**, because a scanner that wakes up during a session ruins its timing;
 - they are on a **separate lab network**, designed for the labs and kept apart from the university network.
 
-That makes them good instruments and bad storage. EEG and behavioural data are personal data under the GDPR. A file with personal data left on a lab PC is a data breach waiting to happen.
+That makes them suitable for running experiments, but not for storing data. EEG and behavioural data are personal data under the GDPR, and a file with personal data left on a lab PC can be read by anyone who uses it.
 
 ## USB storage does not work
 
-USB sticks and external drives are blocked on all lab PCs. This keeps malware out of an unprotected network, and stops data from leaving on a stick that gets lost. It is not a fault, and there is no exception.
+USB sticks and external drives are blocked on all lab PCs. This keeps malware out of an unprotected network, and stops data from leaving on a stick that gets lost. This is intentional, not a fault.
 
 Other USB devices (button boxes, the EventExchanger, keyboards) work as usual.
 
@@ -50,7 +50,7 @@ You produce data on both PCs:
 | Google Drive | Works, with your **university** account |
 | Private cloud accounts (personal OneDrive, Google, Dropbox, iCloud) | **No.** Research data with personal data does not go to a private account |
 | USB stick or drive | Does not work on lab PCs |
-| E-mail | **No.** Never send research data by e-mail, not even to yourself |
+| E-mail | **No.** Research data is not sent by e-mail, also not to yourself |
 
 Unishare is advised because the data stays on university-managed storage, under the university's agreements for personal data.
 
@@ -60,28 +60,28 @@ Unishare is advised because the data stays on university-managed storage, under 
 2. **Upload the files from both PCs** to your Unishare folder, in a browser on the lab PC.
 3. **Check the upload**: the same number of files, the same sizes, and the recording opens on your own computer.
 4. **Delete the files from the lab PC**, and empty the recycle bin.
-5. **Log out** of Unishare (or OneDrive, or Google Drive) in the browser, and close it. The next person in the lab must not find your account open.
+5. **Log out** of Unishare (or OneDrive, or Google Drive) in the browser, and close it. That way the next person in the lab does not find your account open.
 
 ## Files on lab PCs are not safe
 
-**Anyone can delete files on a lab PC, at any time.** Lab PCs are cleaned up without notice, and other users have full access. A recording that is still on the lab PC tomorrow is luck, not storage.
+**Anyone can delete files on a lab PC, at any time.** Lab PCs are cleaned up without notice, and other users have full access. You cannot count on a recording still being there the next day.
 
-- **Transfer your data at the end of every session**, and at the very least **every day** you record. Never leave a backlog "to copy later".
-- **Do not reuse a lab PC folder as your study's storage**, and do not expect to find yesterday's files there.
-- If a file is gone, it is gone: do not count on any backup of lab PCs.
+- **Transfer your data at the end of every session**, and at the very least **every day** you record. Copying "later" tends to be forgotten.
+- **A lab PC folder is not a place to keep your study's data**; yesterday's files may no longer be there.
+- Lab PCs are not backed up for your data, so a deleted file cannot be recovered.
 
 ## While the study is running: encrypted storage
 
 Between the session and the end of the study, keep the data in an **encrypted VeraCrypt container**, preferably on your Y drive so that it is backed up. How to make and use one: [Encrypted storage (VeraCrypt)](encrypted-storage.md).
 
-- Store raw data, behavioural logs and the key between participant codes and names in the container, never in an ordinary folder.
+- Store raw data, behavioural logs and the key between participant codes and names in the container, rather than in an ordinary folder.
 - **Keep the key file (participant code to name) apart from the data**, and only as long as you need it.
-- Avoid portable drives for personal data. If you must use one, encrypt it.
+- Avoid portable drives for personal data. If you do use one, encrypt it.
 - At the end of the study, archive the data according to the university's research data policy and your data management plan.
 
 ## Good practice
 
-- **Use participant codes, never names**, in file names and inside files.
+- **Use participant codes instead of names**, in file names and inside files.
 - **Name files consistently**, for example `studyname_sub-012_ses-1.vhdr`. Decide on the pattern before your first participant.
 - **Check the copy** before you delete the original: same number of files, same sizes, and the recording opens.
 - **Keep a lab log** for each session: date, lab, participant code, cap and size, notes on impedance and problems. A paper form in the lab or a file in your project folder both work.

@@ -19,7 +19,7 @@ Send a code for every moment you may want to epoch on, or check afterwards:
 - the start and end of blocks and of the experiment;
 - feedback, cues, masks: anything that appears on screen and could evoke a response in the EEG.
 
-Do not try to put everything into the code. The trial number, the exact stimulus file and the reaction time belong in your **behavioural log**. You link the two afterwards by the order of the events, so keep that order identical in both.
+The code does not need to carry everything. The trial number, the exact stimulus file and the reaction time belong in your **behavioural log**. You link the two afterwards by the order of the events, so keep that order identical in both.
 
 ## An example code book
 
@@ -57,7 +57,7 @@ The EVT-2 sets pulse durations in whole milliseconds, so round up, and add a mar
 A new code is only seen when the lines change to a new non-zero value. With pulses, the lines return to 0 after each code, so:
 
 - **Leave at least two full samples between the end of one pulse and the start of the next**, so the lines are seen at 0 in between. Between two onsets that is the pulse duration plus two samples: with 10 ms pulses at 512 Hz, at least 14 ms. Leave a margin here too.
-- **Never let two codes overlap.** What the EVT-2 does with a second code while the first pulse is still on is **undefined**:
+- **Avoid overlapping codes.** What the EVT-2 does with a second code while the first pulse is still on is **undefined**:
   - **older EVT devices can go into an unknown state, and every code after that is lost**, for the rest of the session;
   - newer EVT devices ignore the second code.
 
@@ -66,11 +66,11 @@ A new code is only seen when the lines change to a new non-zero value. With puls
 
 ## Pulse or Write?
 
-Use **Pulse**. If you use **Write**, the code stays on the lines until you change it: you must clear the lines (write 0) before sending the same code again, and every code you forget to clear hides the next one.
+**Pulse** is the recommended mode. If you use **Write**, the code stays on the lines until you change it: you must clear the lines (write 0) before sending the same code again, and every code you forget to clear hides the next one.
 
-Do not mix the two. The OpenSesame `evt_trigger` plugin pulses relative to the last written value (it combines them bit by bit), so a code that was written and never cleared changes every later pulse.
+Mixing the two can cause problems. The OpenSesame `evt_trigger` plugin pulses relative to the last written value (it combines them bit by bit), so a code that was written and never cleared changes every later pulse.
 
-**Always write 0 at the start of the experiment.** You cannot know in what state the previous user, or a crashed run, left the EventExchanger. Writing 0 before the first code puts every line low, so your first pulse starts from a known state:
+**Write 0 at the start of the experiment.** You cannot know in what state the previous user, or a crashed run, left the EventExchanger. Writing 0 before the first code puts every line low, so your first pulse starts from a known state:
 
 | Software | Write 0 at the start |
 |---|---|
@@ -78,7 +78,7 @@ Do not mix the two. The OpenSesame `evt_trigger` plugin pulses relative to the l
 | OpenSesame inline / Python | `evt.write_lines(0)` (or `evt.clear_lines()`) right after opening the device |
 | MATLAB | `EE.SetLines(uint8(0));` right after `EE.Start()` |
 
-Do the same at the end of the experiment, so the next user starts clean too.
+Doing the same at the end of the experiment leaves a clean state for the next user.
 
 ## Check the codes against the log
 

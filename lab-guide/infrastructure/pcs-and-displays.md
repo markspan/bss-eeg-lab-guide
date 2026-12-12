@@ -50,7 +50,7 @@ What 120 Hz means for your experiment:
 - **The image is drawn from top to bottom.** A stimulus at the top of the screen appears up to 8 ms earlier than one at the bottom.
 - **Every subject-room monitor has a photodiode**, recorded on an auxiliary channel of the amplifier. Draw a white patch under it with each stimulus, and you know to the sample when the image appeared. See [Checking your event codes](../event-codes/verifying.md).
 
-Do not change the resolution or refresh rate. If your experiment needs another setting, ask lab support.
+The resolution and refresh rate are set for all users. If your experiment needs another setting, please ask lab support.
 
 ## The DVI splitter
 
@@ -65,8 +65,8 @@ The stimulus PC's display goes through a DVI splitter to two identical monitors:
 
 Things to know:
 
-- **120 Hz needs dual-link DVI.** The splitter and all cables are dual-link. A single-link cable or a different splitter limits the monitors to 60 Hz. Do not swap cables.
-- **Both monitors must stay the same model and setting.** The PC sees one display. A different monitor on one side of the splitter can make the PC fall back to a lower refresh rate.
+- **120 Hz needs dual-link DVI.** The splitter and all cables are dual-link. A single-link cable or a different splitter limits the monitors to 60 Hz, so please leave the cables as they are.
+- **Both monitors need to be the same model, with the same settings.** The PC sees one display. A different monitor on one side of the splitter can make the PC fall back to a lower refresh rate.
 - **Check the refresh rate when something seems off.** OpenSesame and Psychtoolbox both report the refresh rate they measure. Anything far from 120 Hz means something in the chain changed. Report it.
 
 ## Audio
@@ -101,10 +101,10 @@ The subject room has **one monitor**. It is connected to both PCs: the stimulus 
 |---|---|
 | Cap preparation | Acquisition PC: you see Charmeleon's impedances while you work on the cap |
 | Signal check with the participant | Acquisition PC, if you want to show blinks or jaw clenching on the live EEG |
-| **Experiment** | **Stimulus PC** (usually DVI). Always switch back before you start |
+| **Experiment** | **Stimulus PC** (usually DVI). Switch back before you start |
 
-- **Switch back to the stimulus PC before the experiment starts**, and check that the participant sees the first screen of your experiment. A participant looking at the EEG traces instead of your stimuli is a lost session.
+- **Switch back to the stimulus PC before the experiment starts**, and check that the participant sees the first screen of your experiment. It is easy to forget, and the participant would then see the EEG traces instead of your stimuli.
 - **The photodiode sits on this monitor**, so it only sees your stimuli when the stimulus PC is selected.
 - Instead of switching, you can also follow the impedances on a phone or tablet through Charmeleon's web view (see [Impedance](../eeg/impedance.md)).
 
-Usually the **DVI input** is the stimulus PC; the acquisition PC is on one of the other inputs. Check the label on the screen, or simply look what each input shows.
+Usually the **DVI input** is the stimulus PC; the acquisition PC is on one of the other inputs. Check the label on the screen, or look at what each input shows.

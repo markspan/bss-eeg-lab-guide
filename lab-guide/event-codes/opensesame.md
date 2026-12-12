@@ -20,7 +20,7 @@ We advise running every experiment from its **own copy of OpenSesame**, not from
 4. **Bring the folder to the stimulus PC** over the network (Unishare), together with your experiment, and run it from there.
 5. **Archive the folder with your data** at the end of the study. The experiment can then be rerun exactly as your participants saw it, with the same OpenSesame, the same plugins and the same Python packages.
 
-Never update this copy during data collection: a new version can change timing or behaviour halfway through your study.
+Updating this copy during data collection is not recommended: a new version can change timing or behaviour halfway through your study.
 
 ## The plugins
 
@@ -84,7 +84,7 @@ A sketchpad with duration 0 returns as soon as the display has been updated, so 
 If the plugin cannot find the EventExchanger, it falls back to DUMMY mode **without stopping the experiment**: your participant does the whole task, and the recording has no codes. Prevent that with an inline script right after the first trigger item, in its **run** phase:
 
 ```python
-# Stop at once if the trigger item fell back to DUMMY mode.
+# Stop if the trigger item fell back to DUMMY mode.
 # The variable is named after the item: connected_device_<item name>.
 if connected_device_trig_target == 'DUMMY':
     raise RuntimeError('No EventExchanger found: check the USB cable, then restart.')

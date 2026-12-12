@@ -16,7 +16,7 @@ The amplifier measures it by sending a tiny, known alternating current through e
 
 ## Why it matters
 
-With modern amplifiers, a high impedance hardly weakens the EEG itself: the amplifier's input impedance is so much higher than the electrode's that almost all of the signal arrives. What high and **uneven** impedances do cause is:
+With modern amplifiers, a high impedance weakens the EEG itself only slightly, because the amplifier's input impedance is much higher than the electrode's. High and **uneven** impedances can, however, cause:
 
 | Problem | Caused by | What you see |
 |---|---|---|
@@ -25,7 +25,7 @@ With modern amplifiers, a high impedance hardly weakens the EEG itself: the ampl
 | **Movement and cable artefacts** | High absolute impedance | Spikes and slow waves when the participant or the cables move |
 | **Thermal noise** | Very high impedance (hundreds of kΩ) | A slightly noisier signal |
 
-So the rule of thumb is: **balance matters more than the lowest number.** A cap with every electrode at 20 to 30 kΩ records better than one with a mix of 2 kΩ and 60 kΩ.
+For this reason, evenly balanced impedances are often more important than the lowest possible value. For example, a cap with every electrode around 20 to 30 kΩ can give cleaner data than one with a mix of 2 kΩ and 60 kΩ.
 
 ## Measuring impedance in our labs
 
@@ -51,14 +51,14 @@ You prepare the cap in the subject room, but Charmeleon runs on the acquisition 
 
 Alternative: Charmeleon's **web view**. In Charmeleon, choose *Web > Web View...*, and open the address it shows (or scan the QR code) in a browser on a phone or tablet on the same network. The head map updates every second.
 
-## Getting impedances down: what works
+## Tips for lowering impedances
 
-- **Reference and ground first.** Every channel is measured against the reference. If the reference is poor, every electrode looks poor.
-- **Part the hair, do not scrub.** Move hair aside with the blunt needle so the electrode sits on the scalp, and gently work the gel in. You want contact, not abrasion.
-- **Enough gel, not too much.** Add gel until the value drops. Too much gel runs to the next electrode and **bridges** them: two channels then record the same signal.
+- **Start with reference and ground.** Every channel is measured against the reference, so a poor reference makes every electrode look poor.
+- **Part the hair.** Move hair aside with the blunt needle so the electrode sits on the scalp, and gently work the gel in. The aim is good contact; scrubbing the skin is usually not needed.
+- **Enough gel, not too much.** Add gel until the value drops. Too much gel can run to the next electrode and **bridge** them, so that two channels record the same signal.
 - **Give it a moment.** Impedance keeps falling for a few seconds as the gel spreads. Check again before adding more.
-- **Even out the outliers.** Work on the electrodes far above the rest; do not over-prepare the ones that are already fine.
+- **Even out the outliers.** Focus on the electrodes that are far above the rest; the ones that are already fine usually need no more work.
 
 ## Further reading
 
-The [Charmeleon README](https://github.com/markspan/Charmeleon) explains the physics in more depth: the voltage divider, common-mode rejection and why the 5 kΩ habit is mostly history.
+The [Charmeleon README](https://github.com/markspan/Charmeleon) explains the background in more depth, including the voltage divider between electrode and amplifier, common-mode rejection, and how impedance targets relate to modern amplifiers.
