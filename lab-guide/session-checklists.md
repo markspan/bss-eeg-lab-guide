@@ -31,6 +31,7 @@ Print this page, or keep it open on your phone. Tick every item, every session.
 - ☐ Experiment started in test mode: codes appear in the signal display, and the photodiode channel responds to the white patch
 - ☐ EventExchanger found (no DUMMY mode)
 - ☐ Response devices work
+- ☐ H-186: eego taken off the charger
 - ☐ H-184: EyeLink camera power plugged in (otherwise: "no eyelink camera found"), EyeLink PC on, camera image fine
 - ☐ Informed consent form and participant information ready
 
@@ -62,6 +63,7 @@ Print this page, or keep it open on your phone. Tick every item, every session.
 - ☐ Blunt needles in the medical waste box; syringes reused for at most one day, then in the plastic bin in the hall
 - ☐ Dryers full? Waited for room; no cap left lying around in H-171
 - ☐ Dry cap taken back to your own lab
+- ☐ H-186: eego back on the charger
 - ☐ H-184: EyeLink camera power unplugged
 - ☐ Lab left the way you would want to find it: PCs and cables tidy, waste in the bin
 - ☐ Full bins in the lab emptied into the bins in the hallway
