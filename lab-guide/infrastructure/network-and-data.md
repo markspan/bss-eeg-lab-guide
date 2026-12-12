@@ -68,7 +68,7 @@ Unishare is advised because the data stays on university-managed storage, under 
 
 - **Transfer your data at the end of every session**, and at the very least **every day** you record. Copying "later" tends to be forgotten.
 - **A lab PC folder is not a place to keep your study's data**; yesterday's files may no longer be there.
-- Lab PCs are not backed up for your data, so a deleted file cannot be recovered.
+- You cannot count on a backup of lab PCs to recover a deleted file.
 
 ## While the study is running: encrypted storage
 
