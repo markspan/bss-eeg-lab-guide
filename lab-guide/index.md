@@ -39,7 +39,7 @@ Read more in [How a lab is wired](infrastructure/index.md).
 
 These agreements hold in every lab. They protect participants, data and equipment, and they make the labs work for everyone who uses them.
 
-1. **Data should not stay on a lab PC.** Anyone can delete files there, at any time, and lab PCs have no login, no virus scanner and sit on a separate lab network. We ask you to transfer your data over the network (Unishare is advised) at the end of every session, or at least every day you record, to delete it from the lab PC, and to keep it on an encrypted drive while the study runs. See [Lab network and data](infrastructure/network-and-data.md).
+1. **Data should not stay on a lab PC.** Anyone can delete files there, at any time, lab PCs are never backed up, and they have no login, no virus scanner and sit on a separate lab network. We ask you to transfer your data over the network (Unishare is advised) at the end of every session, or at least every day you record, to delete it from the lab PC, and to keep it on an encrypted drive while the study runs. See [Lab network and data](infrastructure/network-and-data.md).
 2. **USB sticks and drives do not work** on lab PCs. This is intentional, to keep the lab network safe.
 3. **Booking.** Book in the calendar, and send an e-mail to the lab managers and the lab administration. See [Booking a lab](our-labs/index.md).
 4. **Test before you collect data.** Run your experiment in the lab, with the amplifier connected, and check that every event code arrives in the recording, before you invite participants. See [Checking your event codes](event-codes/verifying.md).
