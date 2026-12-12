@@ -45,7 +45,7 @@ These rules hold in every lab. They exist to protect participants, data and equi
 4. **Test before you collect data.** Run your experiment in the lab, with the amplifier connected, and check that every event code arrives in the recording, before you invite participants. See [Checking your event codes](event-codes/verifying.md).
 5. **Do not change the lab setup.** Do not swap cables, move the amplifier or change display settings (resolution, refresh rate). Software can be upgraded by anyone, so check the versions on the PC and write them down; run OpenSesame from your own copy ([PCs and displays](infrastructure/pcs-and-displays.md)).
 6. **Clean the cap on the same day.** Caps are washed and disinfected in [H-171](eeg/cap-room.md) directly after the session.
-7. **Leave the lab as you found it.** PCs as you found them, cables tidy, gel and syringes back, waste in the bin.
+7. **Leave the lab the way you would want to find it.** PCs tidy, cables tidy, gel and syringes back, waste in the bin. You are allowed to clean up other people's mess. **Bins are only emptied in the hallway:** if a bin in the lab is full, empty it into a bin in the hallway.
 8. **Report problems** to lab support, even small ones. A problem you work around today ruins someone else's session tomorrow. The same goes for supplies: ask for restocking **before** something runs out.
 
 **Lab support:** the contact details are shown on screen in every lab.

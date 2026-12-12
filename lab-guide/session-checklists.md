@@ -63,7 +63,8 @@ Print this page, or keep it open on your phone. Tick every item, every session.
 - ☐ Dryers full? Waited for room; no cap left lying around in H-171
 - ☐ Dry cap taken back to your own lab
 - ☐ H-184: EyeLink camera power unplugged
-- ☐ Lab tidy, waste in the bin, PCs as you found them
+- ☐ Lab left the way you would want to find it: PCs and cables tidy, waste in the bin
+- ☐ Full bins in the lab emptied into the bins in the hallway
 - ☐ Problems reported to lab support
 - ☐ Supplies running low (gel, stickers, syringes, ...) reported to Research Support, **before** they run out
 
