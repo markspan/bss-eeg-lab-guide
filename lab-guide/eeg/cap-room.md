@@ -23,7 +23,7 @@ Room **H-171** is where caps are washed, disinfected and dried after a session, 
 
 | Facility | Details |
 |---|---|
-| Sink | Hot and cold water, two basins, soap |
+| Sink | Hot and cold water (the hot water can be very hot), two basins, soap |
 | Disinfectant | Gigasept FF (new), 2% working solution; manufacturer's instructions on the wall above the sink |
 | Cap dryers | Two dryers with a timer, two caps each: four caps can dry at the same time |
 | Supplies | Paper towels, cotton pads, syringes, blunt needles, gloves |
@@ -43,7 +43,7 @@ Clean the cap directly after the session. Dried gel is much harder to remove and
 2. **Remove the stickers** from the loose electrodes (mastoids, EOG).
 3. **Rinse the cap in lukewarm soapy water.** Keep the connector out of the water: it must stay dry.
 4. **Clean the electrode openings** carefully with the small stick brush. **Clean the inside of the electrodes with running water only**: let the water from the tap rinse out the gel. Do not touch the electrode surface with a brush or any other tool.
-   > **Water temperature: lukewarm, never hot.** The waveguard manual gives a maximum of **50 °C** (60 °C only for a short rinse). Hotter water damages the cap. The tap in H-171 also gives hot water, so check the temperature before the cap goes under it.
+   > **Water temperature: lukewarm, never hot.** The waveguard manual gives a maximum of **50 °C** (60 °C only for a short rinse). Hotter water damages the cap. **Be careful: the tap in H-171 can give very hot water**, hot enough to damage the cap and to scald your hands. Let the water run, check the temperature with your hand first, and only then hold the cap under it.
 5. **Rinse in clear water.**
 6. **Disinfect: put the cap in the Gigasept solution for 20 minutes, not longer.** Make sure the whole cap and every electrode is wet. Longer soaking does not disinfect better; it wears the cap.
 7. **Rinse in clear water** again, carefully, until no disinfectant is left.
