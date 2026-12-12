@@ -97,13 +97,19 @@
   <path d="M507,390 V397" fill="none" stroke="#2a7f62" stroke-width="2"/>
   <path d="M466,420 H428 V272 H390" fill="none" stroke="#2a7f62" stroke-width="2" marker-end="url(#au)"/>
 
+  <!-- optional headphones for the researcher, from the UM2 (hops over the event line) -->
+  <rect class="box" x="590" y="400" width="104" height="40" rx="6" stroke-dasharray="4 3"/>
+  <text class="t" x="642" y="418" text-anchor="middle">Headphones</text>
+  <text class="s" x="642" y="433" text-anchor="middle">optional</text>
+  <path d="M548,420 H555 A5,5 0 0 1 565,420 H586" fill="none" stroke="#2a7f62" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#au)"/>
+
   <!-- responses -->
   <path class="w" d="M386,215 H436 V355 H476" marker-end="url(#a)"/>
   <text class="s" x="442" y="290" transform="rotate(90 442 290)">USB</text>
 
   <!-- event path -->
   <path class="ev" d="M560,390 V446" marker-end="url(#r)"/>
-  <text class="s" x="566" y="424" fill="#b31b1b">USB</text>
+  <text class="s" x="566" y="400" fill="#b31b1b">USB</text>
   <path class="ev" d="M480,475 H418 V330 H214" marker-end="url(#r)"/>
   <text x="226" y="321" fill="#b31b1b" font-size="11.5" font-weight="600">event codes 1-255, 8 trigger lines</text>
 
