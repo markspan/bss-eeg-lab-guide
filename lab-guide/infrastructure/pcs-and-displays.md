@@ -47,7 +47,6 @@ What 120 Hz means for your experiment:
 
 - **One frame lasts 8.33 ms.** A stimulus can only be on screen for a whole number of frames: 8.33, 16.67, 25, 33.33 ms, and so on. A requested duration of 50 ms is 6 frames; 45 ms is not possible and becomes 41.67 or 50 ms.
 - **Specify durations in frames, or in multiples of 8.33 ms.** In OpenSesame, set a sketchpad's duration a few milliseconds below the target (for example 95 ms for 12 frames, 100 ms), so that it does not wait one frame too long.
-- **The image is drawn from top to bottom.** A stimulus at the top of the screen appears up to 8 ms earlier than one at the bottom.
 - **Every subject-room monitor has a photodiode**, recorded on an auxiliary channel of the amplifier. Draw a white patch under it with each stimulus, and you know to the sample when the image appeared. See [Checking your event codes](../event-codes/verifying.md).
 
 The resolution and refresh rate are set for all users. If your experiment needs another setting, please ask lab support.
