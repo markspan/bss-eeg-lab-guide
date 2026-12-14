@@ -65,7 +65,7 @@ If your study needs one of these monitors, please discuss it with lab support we
 
 #### The tested 480 Hz setup
 
-A 480 Hz setup in our labs has been tested and described by Dimigen, Badea, Simon and Span (2026), who used it for rapid invisible frequency tagging (RIFT) with EEG. Their configuration is a good starting point:
+A 480 Hz setup in **H-184** has been tested and described by Dimigen, Badea, Simon and Span (2026), who used it for rapid invisible frequency tagging (RIFT) with EEG. Their configuration is a good starting point:
 
 | Part | Configuration |
 |---|---|
