@@ -58,36 +58,24 @@ There are also monitors that run at **240 Hz** (4.17 ms per frame) and even **48
 
 - **They only reach these rates over DisplayPort**, not over DVI.
 - **They need a suitable graphics card**, and possibly a different stimulus PC, to actually deliver these rates.
-- **480 Hz has so far only been shown to work without dropped frames on a Linux computer** (see the tested setup below).
+- **480 Hz has so far only been shown to work without dropped frames on a Linux computer** (in H-184; see the footnote below).
 - **They cannot be mirrored to the researcher room** at the moment, so you cannot watch the participant's screen at these rates.
 
 If your study needs one of these monitors, please discuss it with lab support well in advance.
 
-#### The tested 480 Hz setup
+<details markdown="1">
+<summary>Footnote: the tested 480 Hz setup in H-184</summary>
 
-A 480 Hz setup in **H-184** has been tested and described by Dimigen, Badea, Simon and Span (2026), who used it for rapid invisible frequency tagging (RIFT) with EEG. Their configuration is a good starting point:
+Tested for rapid invisible frequency tagging (RIFT) with EEG by Dimigen, Badea, Simon and Span (2026):
 
-| Part | Configuration |
-|---|---|
-| Monitor | ASUS PG27AQDP OLED (firmware MCM103), 480 Hz, at **1920 x 1080** (not its native 2560 x 1440, see DSC below) |
-| Connection | DisplayPort 1.4 |
-| Stimulus PC | Intel Core i7-12700, 32 GB RAM, **AMD RX6600** graphics card |
-| Operating system | **Ubuntu Linux 24.04.2 LTS** (kernel 6.11.0-26-generic), MESA drivers 24.0.7, GNOME in an **X.Org session with Wayland switched off** |
-| Software | Psychtoolbox 3.0.19.16 under MATLAB R2024b |
-| Monitor settings | Brightness 80 %, contrast 80 %, colour depth 18 bit, "Racing Mode" preset; variable refresh rate (VRR) and HDR off; "Uniform Brightness" on, to avoid automatic brightness limiting |
+- ASUS PG27AQDP OLED at 480 Hz and 1920 x 1080, over DisplayPort 1.4; variable refresh rate, HDR and display stream compression (DSC) off.
+- Ubuntu 24.04 in an X.Org session (Wayland off), AMD RX6600 graphics card, Psychtoolbox under MATLAB.
+- After each login, click the Ubuntu notification area once; otherwise Psychtoolbox cannot page-flip ([Psychtoolbox forum](https://psychtoolbox.discourse.group/t/no-pageflipping-on-ubuntu-24-04-lts-with-ubuntu-gnome-desktop-gui/5459/2)).
+- Result: about 1 in 28,000 frames dropped, single frames only.
 
-Settings that made the difference:
+Dimigen, O., Badea, I., Simon, I., & Span, M. M. (2026). Rapid invisible frequency tagging (RIFT) with a consumer monitor: A proof-of-concept. *Journal of Neuroscience Methods, 428*, 110660. [https://doi.org/10.1016/j.jneumeth.2025.110660](https://doi.org/10.1016/j.jneumeth.2025.110660)
 
-- **Display stream compression (DSC) off.** With DSC on, frame timing at 480 Hz was unreliable. Switching it off fixes this, but limits the resolution to full HD.
-- **An Ubuntu 24.04 page-flipping bug.** After each login, Psychtoolbox cannot page-flip until the Ubuntu notification area has been clicked once; the fix lasts until the next login ([Psychtoolbox forum](https://psychtoolbox.discourse.group/t/no-pageflipping-on-ubuntu-24-04-lts-with-ubuntu-gnome-desktop-gui/5459/2)). Without it, occasional drops of 4 to 5 frames caused visible flashes.
-- **Warm-up.** The monitor was given 30 minutes to warm up before recordings.
-
-With this configuration, 47 of more than 1.3 million frames were mistimed, about 1 in 28,000, and these were single-frame drops. The OLED refreshes from top to bottom; a photodiode in the top-left corner saw each frame about 0.75 ms before the middle of the screen.
-
-**References**
-
-- Dimigen, O., Badea, I., Simon, I., & Span, M. M. (2026). Rapid invisible frequency tagging (RIFT) with a consumer monitor: A proof-of-concept. *Journal of Neuroscience Methods, 428*, 110660. [https://doi.org/10.1016/j.jneumeth.2025.110660](https://doi.org/10.1016/j.jneumeth.2025.110660)
-- Dimigen, O., & Stein, A. (2024). A high-speed OLED monitor for precise stimulation in vision, eye-tracking, and EEG research. *bioRxiv*. [https://doi.org/10.1101/2024.09.13.612866](https://doi.org/10.1101/2024.09.13.612866)
+</details>
 
 ## The DVI splitter
 
