@@ -52,6 +52,17 @@ What 120 Hz means for your experiment:
 
 The resolution and refresh rate are set for all users. If your experiment needs another setting, please ask lab support.
 
+### Faster monitors: 240 Hz and 480 Hz
+
+There are also monitors that run at **240 Hz** (4.17 ms per frame) and even **480 Hz** (2.08 ms per frame). They are not part of the standard setup, and they come with limitations:
+
+- **They only reach these rates over DisplayPort**, not over DVI.
+- **They need a suitable graphics card**, and possibly a different stimulus PC, to actually deliver these rates.
+- **480 Hz has so far only been shown to work without dropped frames on a Linux computer.**
+- **They cannot be mirrored to the researcher room** at the moment: the DVI splitter does not support them, so you cannot watch the participant's screen at these rates.
+
+If your study needs one of these monitors, please discuss it with lab support well in advance.
+
 ## The DVI splitter
 
 <figure style="text-align: center;">
