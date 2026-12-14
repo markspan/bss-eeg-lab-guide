@@ -23,9 +23,9 @@
   <text class="h" x="466" y="42">Researcher room</text>
 
   <!-- subject room -->
-  <rect class="box" x="50" y="60" width="336" height="60" rx="6"/>
-  <text class="t" x="218" y="84" text-anchor="middle">Subject monitor, 120 Hz, with photodiode</text>
-  <text class="s" x="218" y="103" text-anchor="middle">input selector: stimulus PC or acquisition PC</text>
+  <rect class="box" x="50" y="60" width="336" height="140" rx="6"/>
+  <text class="t" x="218" y="122" text-anchor="middle">Subject monitor, 120 Hz, with photodiode</text>
+  <text class="s" x="218" y="141" text-anchor="middle">input selector: stimulus PC or acquisition PC</text>
 
   <!-- photodiode on the subject monitor, recorded on an AUX channel of the amplifier -->
   <rect x="54" y="64" width="16" height="16" rx="2" fill="#2f2f2f"/>
@@ -33,9 +33,9 @@
   <path d="M54,72 H34 V320 H46" fill="none" stroke="#c98a00" stroke-width="2" marker-end="url(#p)"/>
   <text x="29" y="214" fill="#c98a00" font-size="11" font-weight="600" text-anchor="middle" transform="rotate(-90 29 214)">photodiode to AUX</text>
 
-  <rect class="box" x="50" y="190" width="336" height="50" rx="6"/>
-  <text class="t" x="218" y="212" text-anchor="middle">Keyboard, mouse, RSP button box</text>
-  <text class="s" x="218" y="229" text-anchor="middle">participant responses</text>
+  <rect class="box" x="50" y="214" width="336" height="40" rx="6"/>
+  <text class="t" x="218" y="232" text-anchor="middle">Keyboard, mouse, RSP button box</text>
+  <text class="s" x="218" y="247" text-anchor="middle">participant responses</text>
 
   <rect class="key" x="50" y="300" width="160" height="60" rx="6"/>
   <text class="t" x="130" y="326" text-anchor="middle">EEG amplifier</text>
@@ -59,9 +59,9 @@
   <text class="t" x="840" y="86" text-anchor="middle">Acquisition monitor</text>
   <text class="s" x="840" y="104" text-anchor="middle">OpenViBE, Charmeleon</text>
 
-  <rect class="box" x="480" y="200" width="160" height="50" rx="6"/>
-  <text class="t" x="560" y="222" text-anchor="middle">DVI splitter</text>
-  <text class="s" x="560" y="239" text-anchor="middle">dual-link</text>
+  <rect class="box" x="480" y="140" width="160" height="40" rx="6"/>
+  <text class="t" x="560" y="158" text-anchor="middle">DVI splitter</text>
+  <text class="s" x="560" y="173" text-anchor="middle">dual-link</text>
 
   <rect class="box" x="480" y="285" width="160" height="70" rx="6"/>
   <text class="t" x="560" y="314" text-anchor="middle">Stimulus PC</text>
@@ -80,22 +80,24 @@
   <text class="s" x="840" y="489" text-anchor="middle">and internet</text>
 
   <!-- video -->
-  <path class="dv" d="M560,285 V254" marker-end="url(#a)"/>
-  <text class="s" x="566" y="274">DVI</text>
-  <path class="dv" d="M560,200 V124" marker-end="url(#a)"/>
-  <path class="dv" d="M480,225 H462 V150 H130 V124" marker-end="url(#a)"/>
+  <path class="dv" d="M560,285 V184" marker-end="url(#a)"/>
+  <text class="s" x="566" y="238">DVI</text>
+  <path class="dv" d="M560,140 V124" marker-end="url(#a)"/>
+  <path class="dv" d="M480,160 H390" marker-end="url(#a)"/>
+  <text class="s" x="398" y="154">stimulus PC</text>
   <path class="dv" d="M840,320 V124" marker-end="url(#a)"/>
-  <path class="dv" d="M790,320 V136 H306 V124" marker-end="url(#a)"/>
+  <path class="dv" d="M790,320 V190 H390" marker-end="url(#a)"/>
+  <text class="s" x="398" y="184">acquisition PC</text>
 
   <!-- audio: stimulus PC -> UM2 (USB) -> speakers in the subject room -->
-  <rect class="box" x="236" y="252" width="150" height="40" rx="6"/>
-  <text class="t" x="311" y="270" text-anchor="middle">Speakers</text>
-  <text class="s" x="311" y="285" text-anchor="middle">audio stimuli</text>
+  <rect class="box" x="236" y="264" width="150" height="38" rx="6"/>
+  <text class="t" x="311" y="281" text-anchor="middle">Speakers</text>
+  <text class="s" x="311" y="295" text-anchor="middle">audio stimuli</text>
   <rect class="box" x="466" y="385" width="96" height="40" rx="6"/>
   <text class="t" x="514" y="403" text-anchor="middle">UM2</text>
   <text class="s" x="514" y="418" text-anchor="middle">USB audio</text>
   <path d="M514,355 V381" fill="none" stroke="#2a7f62" stroke-width="2" marker-end="url(#au)"/>
-  <path d="M466,405 H428 V272 H390" fill="none" stroke="#2a7f62" stroke-width="2" marker-end="url(#au)"/>
+  <path d="M466,405 H428 V283 H390" fill="none" stroke="#2a7f62" stroke-width="2" marker-end="url(#au)"/>
 
   <!-- optional headphones for the researcher, from the UM2 -->
   <rect class="box" x="466" y="447" width="96" height="40" rx="6" stroke-dasharray="4 3"/>
@@ -103,13 +105,13 @@
   <text class="s" x="514" y="480" text-anchor="middle">optional</text>
   <path d="M514,425 V443" fill="none" stroke="#2a7f62" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#au)"/>
 
-  <!-- stimulus PC on the lab network too (hops over the data line) -->
-  <path class="w" d="M640,320 H730 V360 A5,5 0 0 1 730,370 V475 H756" marker-end="url(#a)"/>
+  <!-- stimulus PC on the lab network too -->
+  <path class="w" d="M640,320 H730 V475 H756" marker-end="url(#a)"/>
   <text class="s" x="736" y="430" transform="rotate(90 736 430)">network</text>
 
   <!-- responses -->
-  <path class="w" d="M386,215 H436 V320 H476" marker-end="url(#a)"/>
-  <text class="s" x="442" y="258" transform="rotate(90 442 258)">USB</text>
+  <path class="w" d="M386,234 H436 V320 H476" marker-end="url(#a)"/>
+  <text class="s" x="442" y="266" transform="rotate(90 442 266)">USB</text>
 
   <!-- event path -->
   <path class="ev" d="M600,355 V506" marker-end="url(#r)"/>
@@ -118,7 +120,7 @@
   <text x="226" y="321" fill="#b31b1b" font-size="11.5" font-weight="600">event codes 1-255, 8 trigger lines</text>
 
   <!-- data path -->
-  <path class="w" d="M130,360 V578 H700 V365 H756" marker-end="url(#a)"/>
+  <path class="w" d="M130,360 V578 H935 V355 H924" marker-end="url(#a)"/>
   <text class="s" x="140" y="596">EEG and trigger channel, sample by sample</text>
   <path class="w" d="M840,390 V446" marker-end="url(#a)"/>
 
