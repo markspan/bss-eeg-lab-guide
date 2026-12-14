@@ -68,26 +68,7 @@ Software can only send the code after it asked for the display update. The **pho
 2. **Make sure the AUX channel is recorded.** OpenViBE UG only records channels that have a name: the photodiode's AUX channel must be named in your [montage](../eeg/montages.md) (for example `Photo`).
 3. **Compare the photodiode's onset with the event code**, over many trials. The mean difference is your delay; its spread is your jitter.
 4. **Or epoch on the photodiode itself.** Detect the onsets in the AUX channel (a threshold crossing) and use those as your event times, with the event code telling you *which* event it was. This removes the display delay from your data altogether.
-
-```python
-# Screen onsets from the photodiode channel, matched to the event codes.
-import mne
-import numpy as np
-
-raw = mne.io.read_raw_brainvision("sub-012.vhdr", preload=True)
-diode = raw.get_data(picks="Photo")[0]                 # AUX channel named in the montage
-level = (np.percentile(diode, 5) + np.percentile(diode, 95)) / 2
-rising = np.flatnonzero((diode[1:] > level) & (diode[:-1] <= level)) + 1
-
-events, _ = mne.events_from_annotations(raw)
-for code_sample in events[:, 0]:
-    after = rising[rising >= code_sample]
-    if after.size:
-        delay_ms = (after[0] - code_sample) / raw.info["sfreq"] * 1000
-        print(f"code at sample {code_sample}: screen {delay_ms:.1f} ms later")
-```
-
-Check the polarity of the signal first: depending on the wiring, a white patch may give a rising or a falling edge. Flip the comparison if it falls.
+   An example script is in [Technical notes](../technical-notes.md).
 
 **Which AUX channel?** Look at the amplifier: the photodiode's cable is plugged into one of its AUX inputs. **Where on the screen?** Look at the monitor: draw your patch under the diode, and check in a test recording that the channel responds.
 

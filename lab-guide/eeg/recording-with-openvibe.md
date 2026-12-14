@@ -89,9 +89,7 @@ EEG = pop_loadbv(pwd, 'sub-012.vhdr');
 
 ## How the timing is handled
 
-- Every sample gets its own time stamp, and every trigger lands on the sample where the amplifier saw it.
-- A code counts once it has been stable for **two samples**. This filters out the brief in-between values while the lines switch. It also means your pulse must last at least two samples. See [Designing event codes](../event-codes/designing-event-codes.md).
-- A code is sent when the trigger value **changes to a non-zero value**. A return to 0 is not an event.
+Every trigger lands on the sample where the amplifier saw it, and a code counts once it has been stable for two samples. Details: [Technical notes](../technical-notes.md).
 
 ## When something goes wrong
 

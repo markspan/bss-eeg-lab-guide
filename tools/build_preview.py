@@ -113,7 +113,7 @@ def inline_image(page: Page, src: str, root: Path) -> str:
 
 def render(page: Page, ids: dict[str, str], root: Path) -> str:
     """Render one page body to HTML with links and images resolved."""
-    md = markdown.Markdown(extensions=["tables", "fenced_code", "sane_lists", "md_in_html"])
+    md = markdown.Markdown(extensions=["tables", "fenced_code", "sane_lists", "md_in_html", "toc"])
     out = md.convert(page.body)
     out = re.sub(r'href="([^"]+)"',
                  lambda m: f'href="{html.escape(resolve_link(page, html.unescape(m.group(1)), ids, root))}"', out)

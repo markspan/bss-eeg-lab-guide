@@ -58,24 +58,10 @@ There are also monitors that run at **240 Hz** (4.17 ms per frame) and even **48
 
 - **They only reach these rates over DisplayPort**, not over DVI.
 - **They need a suitable graphics card**, and possibly a different stimulus PC, to actually deliver these rates.
-- **480 Hz has so far only been shown to work without dropped frames on a Linux computer** (in H-184; see the footnote below).
+- **480 Hz has so far only been shown to work without dropped frames on a Linux computer** (in H-184; see [Technical notes](../technical-notes.md)).
 - **They cannot be mirrored to the researcher room** at the moment, so you cannot watch the participant's screen at these rates.
 
 If your study needs one of these monitors, please discuss it with lab support well in advance.
-
-<details markdown="1">
-<summary>Footnote: the tested 480 Hz setup in H-184</summary>
-
-Tested for rapid invisible frequency tagging (RIFT) with EEG by Dimigen, Badea, Simon and Span (2026):
-
-- ASUS PG27AQDP OLED at 480 Hz and 1920 x 1080, over DisplayPort 1.4; variable refresh rate, HDR and display stream compression (DSC) off.
-- Ubuntu 24.04 in an X.Org session (Wayland off), AMD RX6600 graphics card, Psychtoolbox under MATLAB.
-- After each login, click the Ubuntu notification area once; otherwise Psychtoolbox cannot page-flip ([Psychtoolbox forum](https://psychtoolbox.discourse.group/t/no-pageflipping-on-ubuntu-24-04-lts-with-ubuntu-gnome-desktop-gui/5459/2)).
-- Result: about 1 in 28,000 frames dropped, single frames only.
-
-Dimigen, O., Badea, I., Simon, I., & Span, M. M. (2026). Rapid invisible frequency tagging (RIFT) with a consumer monitor: A proof-of-concept. *Journal of Neuroscience Methods, 428*, 110660. [https://doi.org/10.1016/j.jneumeth.2025.110660](https://doi.org/10.1016/j.jneumeth.2025.110660)
-
-</details>
 
 ## The DVI splitter
 

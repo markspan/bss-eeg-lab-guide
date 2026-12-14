@@ -88,7 +88,9 @@ details{margin:16px 0;padding:8px 14px;border:1px solid var(--line);border-radiu
   function show() {
     const id = location.hash.slice(1);
     const target = document.getElementById(id);
-    const page = target && target.tagName === 'ARTICLE' ? id : home;
+    // A hash can name a page (article) or a heading inside one.
+    const art = target ? target.closest('article') : null;
+    const page = art ? art.id : home;
     arts.forEach(a => a.hidden = a.id !== page);
     links.forEach(a => a.classList.toggle('on', a.dataset.id === page));
     const i = order.indexOf(page);
@@ -96,7 +98,7 @@ details{margin:16px 0;padding:8px 14px;border:1px solid var(--line);border-radiu
     pager.innerHTML = (prev ? `<a href="#${prev}">&larr; ${title(prev)}</a>` : '<span></span>') +
                       (next ? `<a href="#${next}">${title(next)} &rarr;</a>` : '');
     document.getElementById('side').classList.remove('open');
-    window.scrollTo(0, 0);
+    if (target && target !== art) target.scrollIntoView(); else window.scrollTo(0, 0);
   }
   addEventListener('hashchange', show);
   show();

@@ -75,4 +75,5 @@ These agreements hold in every lab. They protect participants, data and equipmen
 - [Sending event codes](event-codes/index.md): designing codes, OpenSesame, MATLAB, Python, EEG with EyeLink, checking timing.
 - [Session checklists](session-checklists.md): before, during and after a session.
 - [Troubleshooting](troubleshooting.md): common problems and their causes.
+- [Technical notes](technical-notes.md): background and details for specialised setups.
 - [Glossary](glossary.md).
